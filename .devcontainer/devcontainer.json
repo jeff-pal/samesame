@@ -1,0 +1,9 @@
+{
+  "name": "Applicant identity resolution: exercises",
+  "image": "mcr.microsoft.com/devcontainers/python:3.11",
+  "postCreateCommand": "pip install --user -r exercises/requirements.txt",
+  "customizations": {
+    "codespaces": { "openFiles": ["exercises/README.md"] },
+    "vscode": { "extensions": ["ms-python.python", "ms-toolsai.jupyter"] }
+  }
+}

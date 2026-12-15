@@ -1,0 +1,601 @@
+record_id,source_system,source_id,first_name,last_name,birth_date,email,phone,postal_code,level,entry_term,program,crm_id,common_app_id,test_scores_id,legacy_sis_id
+r-0001,crm,6186174,Daniel,Johnson-Lee,1980-02-01,danielj91@alumni.example.edu,(818) 555-0104,04906,graduate,Fall 2005,MBA (Full-Time),6186174,4384399,,5515889
+r-0002,crm,2426723,José,Martinez,1977-07-08,jmartinez@alumni.example.edu,(718) 555-0135,21380,graduate,Fall 2005,MBA (Part-Time),2426723,,,9116934
+r-0003,crm,1766393,Vikram,Kim,1961-12-15,vkim@alumni.example.edu,(206) 555-0105,87674,graduate,Fall 1990,MBA (Part-Time),1766393,2563819,,6983579
+r-0004,crm,5737922,Gabriela,Pérez Soto,1965-06-12,gabrielap28@alumni.example.edu,(404) 555-0168,96569,graduate,Fall 1991,MBA (Part-Time),5737922,,,7553873
+r-0005,crm,6969959,Xin,Wang,1970-01-08,wang.xin@alumni.example.edu,(503) 555-0183,66436,graduate,Fall 1993,MS Data Science,6969959,,,7833134
+r-0006,crm,9448643,Vikram,Gupta,1968-12-19,vikram_gupta76@alumni.example.edu,(214) 555-0196,07176,graduate,Fall 1997,Master of Public Policy,9448643,3519714,7410771,1627606
+r-0007,crm,5867395,Priya,Shah,1972-10-15,pshah@alumni.example.edu,(619) 555-0198,85013,graduate,Fall 1999,MS Finance,5867395,8769633,2565160,
+r-0008,crm,4885101,Mei,Wang,1976-03-17,wang.mei@alumni.example.edu,(404) 555-0169,70515,graduate,Fall 2000,MBA (Full-Time),4885101,,,
+r-0009,crm,3701920,Rohan,Krishnan,1964-03-22,rohankrishnan57@alumni.example.edu,(469) 555-0191,41858,graduate,Fall 1994,MS Data Science,3701920,,,
+r-0010,crm,9779300,José,Thompson,1962-06-01,thompson.jose@alumni.example.edu,(718) 555-0109,68392,graduate,Fall 1990,MBA (Part-Time),9779300,,3201130,7045105
+r-0011,crm,8229326,Hao,Singh,1975-04-26,haosingh93@alumni.example.edu,(857) 555-0193,08101,graduate,Fall 2005,MS Mechanical Engineering,8229326,7503423,2258262,
+r-0012,crm,9347047,Nicholas,White,1966-04-18,nicholas_white52@alumni.example.edu,(978) 555-0112,07631,graduate,Fall 1996,MS Mechanical Engineering,9347047,1250681,6193258,2462431
+r-0013,crm,9370358,Sophia,Haddad,1966-07-02,sophia.haddad@alumni.example.edu,(978) 555-0184,95164,graduate,Fall 1991,MS Data Science,9370358,6263326,5959482,5699588
+r-0014,crm,7095636,Alejandro,Ibáñez,1970-01-02,ibanez.alejandro@alumni.example.edu,(206) 555-0176,09908,graduate,Fall 2000,MS Mechanical Engineering,7095636,2193429,8729953,8940001
+r-0015,crm,5295408,Ananya,Singh,1962-07-22,singh.ananya@alumni.example.edu,(804) 555-0116,89040,graduate,Fall 1990,MS Mechanical Engineering,5295408,,3356313,
+r-0016,crm,9191626,Arjun,Iyer,2006-07-28,iyer.arjun@home.example.net,(602) 555-0147,38354,undergraduate,Fall 2024,BS Biology,9191626,5808770,3163996,9597975
+r-0017,crm,6262096,Diego,Lopez,1997-04-19,diegolopez34@inbox.example.com,(305) 555-0113,98311,graduate,Fall 2021,MS Computer Science,6262096,7932248,,1715977
+r-0018,crm,1957285,Leah,Taylor-Brooks,2008-08-06,leahtaylorbrooks00@mail.example.com,(214) 555-0181,56519,undergraduate,Fall 2026,BS Mechanical Engineering,1957285,,1133260,2766607
+r-0019,crm,5876475,Hiroshi,Zhang,2002-08-12,hiroshizhang70@alumni.example.edu,(313) 555-0169,05723,undergraduate,Fall 2020,BA Psychology,5876475,7698813,,8755747
+r-0020,crm,2568722,Anthony,Allen,1997-10-19,anthonya22@inbox.example.com,(313) 555-0130,22300,graduate,Fall 2026,Master of Public Policy,2568722,8859936,,
+r-0021,crm,8798939,Xin,Huang,2003-02-09,xinhuang58@inbox.example.com,(786) 555-0104,62695,undergraduate,Fall 2021,BA English,8798939,4024485,,
+r-0022,crm,7659629,Mei,Park,1999-08-18,mei_park13@post.example.org,(305) 555-0133,24406,graduate,Fall 2026,MS Computer Science,7659629,,6515017,6744913
+r-0023,crm,9158676,Xin,Xu,2007-04-24,xinx92@alumni.example.edu,(215) 555-0190,58155,undergraduate,Fall 2025,BS Computer Science,9158676,8989636,8626564,3612902
+r-0024,crm,8884747,Imani,Walker,1995-12-17,imaniwalker89@home.example.net,(702) 555-0185,54529,graduate,Fall 2022,MS Finance,8884747,4581434,1525516,
+r-0025,crm,7380120,Mateo,Martinez,2004-11-25,mmartinez@home.example.net,(212) 555-0138,38607,undergraduate,Fall 2023,BA English,7380120,7064842,,
+r-0026,crm,4580607,Zoë,Taylor,1990-10-12,zoetaylor39@student.example.edu,(718) 555-0111,99454,graduate,Fall 2023,MBA (Part-Time),4580607,1384915,,
+r-0027,crm,5527300,Anthony,Taylor,1990-10-12,zoetaylor39@student.example.edu,(718) 555-0111,99454,graduate,Fall 2023,MBA (Part-Time),5527300,3954562,2161974,2370851
+r-0028,crm,6005260,Lan,Chang,2008-07-01,lan_chang92@home.example.net,(857) 555-0117,61902,undergraduate,Fall 2026,BA Psychology,6005260,,8041764,5352802
+r-0029,crm,4088321,Neha,Reddy,1988-12-09,nehareddy09@home.example.net,(917) 555-0180,32359,graduate,Fall 2023,MS Finance,4088321,,8189612,5981239
+r-0030,crm,3760410,Liam,Hernandez,2004-05-15,liamhernandez59@alumni.example.edu,(206) 555-0153,54425,undergraduate,Fall 2022,BA Psychology,3760410,8031349,9984304,
+r-0031,crm,3695916,Lan,Rao,2001-09-24,lan_rao34@home.example.net,(808) 555-0168,98979,undergraduate,Fall 2020,BA English,3695916,,7528651,
+r-0032,crm,4331283,Joseph,Anderson,1996-11-02,janderson@inbox.example.com,(213) 555-0110,85247,graduate,Fall 2025,MS Data Science,4331283,3426274,6310245,8695022
+r-0033,crm,3474414,Margaret,Reid,2008-01-30,margaretreid69@student.example.edu,(617) 555-0110,62645,undergraduate,Fall 2026,BS Computer Science,3474414,6308442,7818036,1061687
+r-0034,crm,8559125,José,Hernandez,2000-06-29,jhernandez@inbox.example.com,(858) 555-0185,15994,graduate,Fall 2025,MS Computer Science,8559125,,,
+r-0035,crm,2634873,Gabriela,Ramírez Castillo,2002-11-09,gabriela.ramirezcastillo@home.example.net,(213) 555-0139,76471,graduate,Fall 2026,MS Mechanical Engineering,2634873,4148361,3786712,
+r-0036,crm,4626181,Hao,Xu,2003-03-08,hao.xu@mail.example.com,(971) 555-0154,87707,graduate,Fall 2025,MS Finance,4626181,4207115,,1241105
+r-0037,crm,7211871,Jing,Kim,2007-09-05,jing_kim99@alumni.example.edu,(313) 555-0155,24087,undergraduate,Fall 2026,BS Mechanical Engineering,7211871,,6150025,3092879
+r-0038,crm,9374022,Anthony,Miller,2006-01-07,amiller@post.example.org,(786) 555-0143,04762,undergraduate,Fall 2024,BS Finance,9374022,,7885148,8144563
+r-0039,crm,9777333,Aditya,Reddy,2003-02-06,aditya.reddy@student.example.edu,(978) 555-0197,32500,undergraduate,Fall 2021,BS Finance,9777333,,3949666,7259939
+r-0040,crm,3967808,Caleb,Okafor-Grant,2007-11-25,caleb.okaforgrant@post.example.org,(718) 555-0145,93125,undergraduate,Fall 2026,BS Finance,3967808,,8312788,8339925
+r-0041,crm,5752118,Lan,Wang,1991-12-08,lan.wang@inbox.example.com,(646) 555-0112,26444,graduate,Fall 2023,MS Finance,5752118,,,
+r-0042,crm,2664720,William,Lewis,1987-12-25,williamlewis61@home.example.net,(303) 555-0101,76244,graduate,Fall 2022,MS Finance,2664720,,,1275590
+r-0043,crm,7900127,Zoë,Schmidt,2006-09-15,zoe_schmidt15@mail.example.com,(202) 555-0119,20556,undergraduate,Fall 2025,BS Mechanical Engineering,7900127,2672723,,1547533
+r-0044,crm,5863789,Jayden,Okafor,2007-01-25,jaydenokafor94@alumni.example.edu,(702) 555-0172,82400,undergraduate,Fall 2025,BS Computer Science,5863789,,8627423,2921009
+r-0045,crm,4280956,Anthony,Jones,2003-04-19,anthony_jones36@post.example.org,(858) 555-0137,05279,undergraduate,Fall 2021,BA English,4280956,,,8783741
+r-0046,crm,7927895,Diego,Hernandez,2006-10-05,diegoh76@mail.example.com,(313) 555-0134,19644,undergraduate,Fall 2025,BA Economics,7927895,,,
+r-0047,crm,7640565,Natalie,Schmidt,1996-01-21,natalie.schmidt@student.example.edu,(214) 555-0176,06225,graduate,Fall 2025,MS Data Science,7640565,7285479,,5489736
+r-0048,crm,5437558,Natalie,Schmidt,1998-11-10,natalieschmidt83@alumni.example.edu,(215) 555-0197,23963,graduate,Fall 2025,MS Data Science,5437558,7957788,,7955106
+r-0049,crm,1548189,Vikram,Rao,1996-03-15,vikram_rao52@inbox.example.com,(713) 555-0185,14711,graduate,Fall 2024,Master of Public Policy,1548189,3573211,,
+r-0050,crm,9706758,Sanjay,Walker,2004-02-08,swalker@home.example.net,(919) 555-0100,87201,undergraduate,Fall 2022,BS Finance,9706758,,,8214533
+r-0051,crm,5057252,Elizabeth,Anderson,1990-12-27,anderson.elizabeth@inbox.example.com,(305) 555-0103,83579,graduate,Fall 2024,MS Computer Science,5057252,,7598776,
+r-0052,crm,8199144,Abigail,Anderson,1990-12-27,abigail_anderson53@student.example.edu,(305) 555-0103,83579,graduate,Fall 2024,MS Computer Science,8199144,7550021,,6337250
+r-0053,crm,9678469,Aiden,Anderson,1989-02-01,anderson.aiden@mail.example.com,(718) 555-0164,36019,graduate,Fall 2023,Master of Public Policy,9678469,4875025,3119470,7576872
+r-0054,crm,5365936,Andrés,Muñoz,2006-11-27,andresmunoz30@student.example.edu,(786) 555-0158,43177,undergraduate,Fall 2025,BA English,5365936,,6409052,2564733
+r-0055,crm,1430171,Zoë,Reid,2001-08-25,zoe_reid42@alumni.example.edu,(313) 555-0163,05853,undergraduate,Fall 2019,BS Biology,1430171,3567729,2321583,1424293
+r-0056,crm,3190232,Stephen,Jones,2008-03-12,stephenj40@student.example.edu,(804) 555-0183,11528,undergraduate,Fall 2026,BA Psychology,3190232,,,
+r-0057,crm,4129876,Wei,Huang,2004-04-04,wei.huang@home.example.net,(214) 555-0155,13904,undergraduate,Fall 2022,BA Economics,4129876,4720435,9982810,
+r-0058,crm,7343582,Anthony,Moore,2003-02-18,anthony_moore81@inbox.example.com,(602) 555-0163,77436,undergraduate,Fall 2021,BS Biology,7343582,,,3412052
+r-0059,crm,1388238,Zoë,Moore,2003-02-18,zoe_moore25@home.example.net,(602) 555-0163,77436,undergraduate,Fall 2021,BS Biology,1388238,,,8702884
+r-0060,crm,3058301,Jennifer,Lewis,2008-02-12,jenniferlewis95@alumni.example.edu,(619) 555-0101,75178,undergraduate,Fall 2026,BS Computer Science,3058301,5738943,4030429,9292055
+r-0061,crm,7063240,Camila,Ramírez Castillo,2000-10-15,cramirezcastillo@post.example.org,(303) 555-0180,85718,graduate,Fall 2025,MBA (Full-Time),7063240,,2688991,1368376
+r-0062,crm,7941491,Jennifer,O'Brien,2003-11-30,jennifero37@inbox.example.com,(773) 555-0167,66772,undergraduate,Fall 2022,BS Mechanical Engineering,7941491,2280314,8044872,6261082
+r-0063,crm,8564486,Katherine,Martínez-Vega,1996-11-20,kmartinezvega@post.example.org,(773) 555-0111,52718,graduate,Fall 2025,MBA (Full-Time),8564486,,1170125,
+r-0064,crm,1527651,Camila,Pérez Soto,1996-01-04,camilap08@alumni.example.edu,(213) 555-0179,74585,graduate,Fall 2021,MS Finance,1527651,6751404,,1084130
+r-0065,crm,3657314,Aditya,Shah,2008-03-30,ashah@alumni.example.edu,(917) 555-0114,13740,undergraduate,Fall 2026,BA English,3657314,5269818,,1495854
+r-0066,crm,9991819,Vikram,Gupta,1995-10-22,vikramgupta27@post.example.org,(808) 555-0135,05289,graduate,Fall 2025,MS Mechanical Engineering,9991819,9585651,,7121849
+r-0067,crm,2925830,Malik,Allen,2005-07-01,malik.allen@student.example.edu,(857) 555-0111,87871,undergraduate,Fall 2023,BA English,2925830,,3324735,3123664
+r-0068,crm,5489424,Ethan,Martin,2008-05-05,emartin@post.example.org,(718) 555-0199,20341,undergraduate,Fall 2026,BS Computer Science,5489424,4342651,,5937884
+r-0069,crm,8835693,Min,García López,2004-08-06,mgarcialopez@student.example.edu,(312) 555-0194,56177,undergraduate,Fall 2022,BA Economics,8835693,,9600949,
+r-0070,crm,4238912,Camila,Nguyen,2001-12-30,camila.nguyen@home.example.net,(804) 555-0154,90929,undergraduate,Fall 2020,BA Economics,4238912,4319815,,
+r-0071,crm,5715786,Hannah,Walker,2007-04-04,hannahw83@mail.example.com,(857) 555-0164,80355,undergraduate,Fall 2025,BS Data Science,5715786,,6227531,4453284
+r-0072,crm,9184459,Xin,Huang,2008-02-10,xhuang@home.example.net,(808) 555-0193,13464,undergraduate,Fall 2026,BA Psychology,9184459,8485284,5557932,
+r-0073,crm,2804542,Alexander,Miller,2008-02-24,alexanderm45@student.example.edu,(312) 555-0171,08862,undergraduate,Fall 2026,BA Psychology,2804542,,6920939,2078208
+r-0074,crm,8539737,Priya,Iyer,2007-05-16,priya.iyer@mail.example.com,(313) 555-0184,64202,undergraduate,Fall 2025,BA English,8539737,1566398,,7875441
+r-0075,crm,5923669,Hiroshi,Zhang,2002-11-16,hzhang@student.example.edu,(619) 555-0103,24648,undergraduate,Fall 2021,BS Mechanical Engineering,5923669,,,
+r-0076,crm,9900282,Leah,Miller,1994-01-12,miller.leah@student.example.edu,(718) 555-0120,49504,graduate,Fall 2022,MS Finance,9900282,1502309,6413691,4119134
+r-0077,crm,7001957,Leah,Miller,1991-01-27,leah.miller@post.example.org,(917) 555-0177,58940,graduate,Fall 2023,MS Data Science,7001957,4610191,,6275644
+r-0078,crm,3051914,Christopher,Smith-Richards,2005-05-12,christophersmithrichards38@inbox.example.com,(804) 555-0176,08181,undergraduate,Fall 2023,BS Computer Science,3051914,1182888,,6394902
+r-0079,crm,4903198,Chloé,Moore,2004-03-25,chloe_moore94@mail.example.com,(919) 555-0171,88563,undergraduate,Fall 2022,BA Psychology,4903198,,4559708,2726714
+r-0080,crm,5664879,Gabriela,Lopez,2002-03-19,gabriela_lopez13@mail.example.com,(404) 555-0179,61306,undergraduate,Fall 2020,BA Psychology,5664879,,,
+r-0081,crm,2255341,Jessica,Thompson,2003-04-23,jessicathompson44@post.example.org,(305) 555-0167,67841,undergraduate,Fall 2021,BA English,2255341,,,
+r-0082,crm,8301537,Diego,Rao,1996-09-18,diegor56@home.example.net,(713) 555-0180,42437,graduate,Fall 2026,MBA (Part-Time),8301537,6370746,1833152,
+r-0083,crm,9365975,Elizabeth,Jones,2006-08-03,elizabeth_jones64@alumni.example.edu,(773) 555-0136,11058,undergraduate,Fall 2024,BA Economics,9365975,5603927,3081929,6484048
+r-0084,crm,7423283,Wei,Wang,2001-01-20,weiwang10@student.example.edu,(202) 555-0157,14567,undergraduate,Fall 2019,BA Psychology,7423283,1356829,1077963,
+r-0085,crm,5770866,Joaquín,Lopez,2007-09-20,joaquinl71@mail.example.com,(202) 555-0180,85844,undergraduate,Fall 2026,BA Psychology,5770866,7758043,9950091,
+r-0086,crm,1656328,Ji-woo,Liu,2007-03-06,jliu@inbox.example.com,(702) 555-0183,92552,undergraduate,Fall 2025,BS Data Science,1656328,1273003,2595845,
+r-0087,crm,7963867,Daniel,Okafor-Grant,2003-06-14,daniel_okaforgrant43@inbox.example.com,(773) 555-0102,48527,undergraduate,Fall 2021,BS Mechanical Engineering,7963867,,6801971,6254198
+r-0088,crm,9284901,Daniel,Okafor-Grant,1995-06-26,danielo21@student.example.edu,(786) 555-0119,22267,graduate,Fall 2026,MBA (Part-Time),9284901,,8626616,3036971
+r-0089,crm,7273103,Emily,White,1991-01-15,white.emily@home.example.net,(512) 555-0168,32349,graduate,Fall 2025,MS Finance,7273103,,4758337,1174416
+r-0090,crm,3327577,Jennifer,Taylor-Brooks,2008-05-22,taylorbrooks.jennifer@post.example.org,(312) 555-0132,07840,undergraduate,Fall 2026,BS Finance,3327577,6416675,,
+r-0091,crm,4797376,Mei,Lee,1996-01-15,mei_lee47@home.example.net,(720) 555-0103,55382,graduate,Fall 2021,MBA (Full-Time),4797376,4207127,,
+r-0092,crm,1082902,Michael,Davis,1991-06-19,michaeld97@home.example.net,(312) 555-0104,38602,graduate,Fall 2025,Master of Public Policy,1082902,,,1722698
+r-0093,crm,2858975,María,Martínez-Vega,2007-10-26,mariamartinezvega38@inbox.example.com,(929) 555-0154,15574,undergraduate,Fall 2026,BS Mechanical Engineering,2858975,6105140,6525223,
+r-0094,crm,7367900,Christopher,Smith-Richards,2001-12-12,christophersmithrichards00@home.example.net,(602) 555-0191,19819,undergraduate,Fall 2020,BS Mechanical Engineering,7367900,3857807,,3011612
+r-0095,crm,3118772,Alejandro,Rodriguez,1990-12-16,arodriguez@home.example.net,(978) 555-0102,52178,graduate,Fall 2025,Master of Public Policy,3118772,3483052,,
+r-0096,crm,7933921,Katherine,Davis,1999-06-25,katherine_davis99@student.example.edu,(215) 555-0145,72568,graduate,Fall 2026,MS Finance,7933921,,,5035313
+r-0097,crm,9018281,Nicholas,Jones,2004-04-04,jones.nicholas@post.example.org,(469) 555-0105,27145,graduate,Fall 2026,MBA (Full-Time),9018281,,,9098468
+r-0098,crm,4788807,Stephen,Allen,1988-03-16,sallen@home.example.net,(619) 555-0115,49238,graduate,Fall 2020,MS Data Science,4788807,5969984,,5066398
+r-0099,crm,4454281,Chloé,Okafor-Grant,2003-01-27,cokaforgrant@mail.example.com,(415) 555-0169,39505,undergraduate,Fall 2021,BA Psychology,4454281,,9298107,1220253
+r-0100,crm,4626151,Jasmine,Okafor,2008-03-05,jokafor@mail.example.com,(818) 555-0135,84817,undergraduate,Fall 2026,BS Computer Science,4626151,7460238,2753801,9852408
+r-0101,crm,9622269,Michael,Patel,2004-10-06,mpatel@alumni.example.edu,(773) 555-0146,51182,undergraduate,Fall 2023,BS Computer Science,9622269,,,8617224
+r-0102,crm,3583673,Alejandro,Gonzalez,2005-07-05,agonzalez@alumni.example.edu,(213) 555-0194,25386,undergraduate,Fall 2023,BS Finance,3583673,,3182053,7100930
+r-0103,crm,7468887,Hannah,Smith-Richards,2004-07-26,hsmithrichards@mail.example.com,(832) 555-0122,94503,undergraduate,Fall 2022,BS Finance,7468887,,,7714324
+r-0104,crm,4153336,Jessica,Moore,2002-05-22,jessica_moore73@post.example.org,(312) 555-0130,65753,graduate,Fall 2025,MBA (Full-Time),4153336,8098339,6153067,
+r-0105,crm,2712355,Camila,Rodriguez,2007-12-31,camila_rodriguez82@inbox.example.com,(929) 555-0152,54666,undergraduate,Fall 2026,BA Economics,2712355,2798071,,8731726
+r-0106,crm,4137838,Noah,Moore,1992-08-04,noahmoore20@inbox.example.com,(305) 555-0166,21057,graduate,Fall 2022,MS Finance,4137838,8989988,,5455671
+r-0107,crm,2985184,Aditya,Iyer,1999-10-28,iyer.aditya@alumni.example.edu,(312) 555-0180,40692,undergraduate,Fall 2018,BA Economics,2985184,,8238926,7659346
+r-0108,crm,9425356,Priya,Patel,2007-11-11,priyap63@alumni.example.edu,(617) 555-0183,28632,undergraduate,Fall 2026,BS Data Science,9425356,6599219,5573282,1824338
+r-0109,crm,7417663,Anthony,Schmidt,2003-08-02,anthonyschmidt26@home.example.net,(404) 555-0156,55477,undergraduate,Fall 2021,BS Finance,7417663,,5932600,3963613
+r-0110,crm,5629265,Jun,Lee,2002-03-22,jun.lee@home.example.net,(602) 555-0159,17060,graduate,Fall 2025,MS Finance,5629265,9281506,,1836704
+r-0111,crm,5176591,Hannah,Taylor,1993-03-25,hannah_taylor63@alumni.example.edu,(469) 555-0197,21886,graduate,Fall 2026,MS Data Science,5176591,,1891503,
+r-0112,crm,5465729,Olivia,Taylor,1993-03-25,hannah_taylor63@alumni.example.edu,(469) 555-0197,21886,graduate,Fall 2026,MS Data Science,5465729,9927688,4799452,
+r-0113,crm,7787380,Andrew,Schmidt,2005-11-14,schmidt.andrew@mail.example.com,(978) 555-0124,48517,undergraduate,Fall 2024,BS Mechanical Engineering,7787380,2699603,5500772,3869392
+r-0114,crm,4415429,María,Schmidt,2003-03-15,maria.schmidt@alumni.example.edu,(773) 555-0196,19910,undergraduate,Fall 2021,BA English,4415429,5831713,,1052124
+r-0115,crm,2581127,Andrés,Ibáñez,2008-03-22,ibanez.andres@alumni.example.edu,(404) 555-0150,81806,undergraduate,Fall 2026,BS Mechanical Engineering,2581127,8998677,,
+r-0116,crm,5003370,Michael,Wilson,1990-09-14,michaelwilson99@student.example.edu,(213) 555-0176,63206,graduate,Fall 2025,MS Finance,5003370,2165255,6572641,
+r-0117,crm,3379573,Andrés,Hernández Ruiz,2003-02-03,andres_hernandezruiz56@inbox.example.com,(602) 555-0104,76048,undergraduate,Fall 2021,BA Economics,3379573,,,1349416
+r-0118,crm,3978208,Valentina,Hernández Ruiz,1995-05-18,valentina_hernandezruiz40@alumni.example.edu,(978) 555-0141,87800,graduate,Fall 2025,MS Data Science,3978208,,,1163307
+r-0119,crm,6907989,Victoria,Harris,2004-04-28,victoriaharris98@post.example.org,(619) 555-0171,40125,undergraduate,Fall 2022,BA English,6907989,,,5152535
+r-0120,crm,8928379,Noah,Clark,2006-11-27,noah.clark@post.example.org,(786) 555-0150,46238,undergraduate,Fall 2025,BS Biology,8928379,1291769,,
+r-0121,crm,4830031,Zoë,Johnson-Lee,2007-04-15,zoejohnsonlee06@inbox.example.com,(312) 555-0113,81699,undergraduate,Fall 2025,BA English,4830031,3806907,,
+r-0122,crm,2677595,Zoë,Johnson-Lee,2007-06-13,zjohnsonlee@student.example.edu,(808) 555-0183,63351,undergraduate,Fall 2025,BS Finance,2677595,6631731,6885129,
+r-0123,crm,5317440,Elizabeth,Miller,1990-08-13,emiller@home.example.net,(415) 555-0153,24041,graduate,Fall 2023,MBA (Full-Time),5317440,,8696560,6916088
+r-0124,crm,6052190,Ethan,Young,2007-11-28,ethanyoung24@post.example.org,(929) 555-0163,18590,undergraduate,Fall 2026,BS Finance,6052190,,,
+r-0125,crm,9126125,Wei,Chen,2008-06-04,wei_chen23@student.example.edu,(919) 555-0141,12369,undergraduate,Fall 2026,BS Data Science,9126125,9712557,,7884009
+r-0126,crm,4695275,Anthony,Clark,1989-11-12,anthony.clark@student.example.edu,(212) 555-0133,86680,graduate,Fall 2023,MS Finance,4695275,,9352238,8226291
+r-0127,crm,7030065,Malik,Robinson,1999-02-25,mrobinson@inbox.example.com,(512) 555-0128,18508,graduate,Fall 2025,MS Data Science,7030065,2497768,7338067,
+r-0128,crm,5595680,Valentina,Ramírez Castillo,1996-09-18,valentina.ramirezcastillo@student.example.edu,(214) 555-0167,59557,graduate,Fall 2022,MS Computer Science,5595680,,,
+r-0129,crm,8537488,Valentina,Ramírez Castillo,2004-12-09,ramirezcastillo.valentina@student.example.edu,(832) 555-0114,90168,undergraduate,Fall 2023,BA English,8537488,,,6852648
+r-0130,crm,6556541,Elizabeth,Taylor-Brooks,2006-11-19,elizabethtaylorbrooks32@home.example.net,(857) 555-0186,41393,undergraduate,Fall 2025,BS Computer Science,6556541,8001036,,4197278
+r-0131,crm,1689543,Isabella,Taylor-Brooks,2006-11-19,isabellat93@inbox.example.com,(857) 555-0186,41393,undergraduate,Fall 2025,BS Biology,1689543,,,
+r-0132,crm,3062947,Neha,Krishnan,2003-08-31,krishnan.neha@mail.example.com,(971) 555-0117,86661,undergraduate,Fall 2021,BA Psychology,3062947,8634097,,
+r-0133,crm,6821657,Neha,Krishnan,2008-04-28,neha.krishnan@inbox.example.com,(857) 555-0144,21333,undergraduate,Fall 2026,BS Mechanical Engineering,6821657,1139836,3468450,3520403
+r-0134,crm,9777607,Wei,Hsu,2001-10-30,weihsu56@home.example.net,(202) 555-0131,98065,undergraduate,Fall 2020,BS Computer Science,9777607,,,
+r-0135,crm,6094327,Jennifer,Walker,2008-03-21,walker.jennifer@home.example.net,(602) 555-0138,19778,undergraduate,Fall 2026,BA English,6094327,2084084,,1687078
+r-0136,crm,4646113,Vikram,Patel,1994-02-18,vikrampatel19@home.example.net,(929) 555-0140,92267,graduate,Fall 2026,MS Data Science,4646113,3070908,6130833,6909866
+r-0137,crm,1010766,Thomas,Thomas,1996-02-03,tthomas@home.example.net,(808) 555-0171,70468,graduate,Fall 2026,MBA (Part-Time),1010766,3310537,5752407,
+r-0138,crm,9422048,Kavya,Garcia,2003-07-03,kavya.garcia@home.example.net,(215) 555-0109,25663,undergraduate,Fall 2021,BA English,9422048,,,2442898
+r-0139,crm,5541070,Hao,Wang,2005-03-21,hao_wang46@post.example.org,(646) 555-0148,62113,undergraduate,Fall 2023,BA Psychology,5541070,4300538,2354222,1539164
+r-0140,crm,8938605,Jun,Kim,2002-05-11,junkim19@post.example.org,(313) 555-0102,35181,undergraduate,Fall 2020,BS Data Science,8938605,,7480045,2646494
+r-0141,crm,5383230,Stephen,Young,1999-10-09,stephen_young92@inbox.example.com,(917) 555-0158,23051,undergraduate,Fall 2018,BA Psychology,5383230,,,8311783
+r-0142,crm,6410314,María,Pérez Soto,1999-12-29,mperezsoto@mail.example.com,(512) 555-0108,93691,undergraduate,Fall 2018,BS Biology,6410314,,4347166,7984561
+r-0143,crm,4347443,Liam,Smith,1999-12-07,liamsmith13@inbox.example.com,(646) 555-0102,66827,undergraduate,Fall 2018,BS Data Science,4347443,2436094,8736886,7307661
+r-0144,crm,8329845,Olivia,Rao,2008-05-09,rao.olivia@mail.example.com,(702) 555-0187,11567,undergraduate,Fall 2026,BS Computer Science,8329845,9834402,6255638,6998844
+r-0145,crm,8858093,Jing,Tanaka,2005-07-15,jing.tanaka@student.example.edu,(929) 555-0105,31116,undergraduate,Fall 2023,BA English,8858093,8827453,7882997,1443289
+r-0146,crm,8061842,Liam,Williams,2008-08-24,liamwilliams38@mail.example.com,(503) 555-0175,19900,undergraduate,Fall 2026,BS Data Science,8061842,3358634,,5070918
+r-0147,crm,9593404,Alejandro,Ramírez Castillo,1993-07-23,aramirezcastillo@mail.example.com,(919) 555-0195,46333,graduate,Fall 2026,MBA (Full-Time),9593404,5921482,7587730,1099872
+r-0148,crm,8764626,Camila,Ramírez Castillo,2007-01-14,camilar74@home.example.net,(917) 555-0129,47637,undergraduate,Fall 2025,BS Data Science,8764626,,,1911778
+r-0149,crm,2420343,Anthony,Miller,2003-01-24,anthony.miller@home.example.net,(313) 555-0194,52069,undergraduate,Fall 2021,BA Psychology,2420343,2795982,2634085,
+r-0150,crm,9077690,Mateo,Allen,2007-03-19,allen.mateo@home.example.net,(786) 555-0101,39254,undergraduate,Fall 2025,BS Data Science,9077690,,,9570152
+r-0151,crm,1889532,Andrés,Martinez,2004-12-23,andres.martinez@post.example.org,(313) 555-0108,22917,undergraduate,Fall 2023,BS Data Science,1889532,,,9309833
+r-0152,crm,3288458,Yuki,Wang,2004-08-29,yukiw55@post.example.org,(804) 555-0142,82290,undergraduate,Fall 2022,BS Data Science,3288458,3596701,6215882,
+r-0153,crm,1108226,Jasmine,Walker,2006-03-22,jwalker@alumni.example.edu,(646) 555-0194,92090,undergraduate,Fall 2024,BS Finance,1108226,,,2126456
+r-0154,crm,1000599,Ethan,Johnson-Lee,2008-08-19,ethanj52@post.example.org,(857) 555-0190,28480,undergraduate,Fall 2026,BS Finance,1000599,3030620,,2738237
+r-0155,crm,8948078,Imani,Kowalski,1989-12-30,ikowalski@student.example.edu,(804) 555-0168,67403,graduate,Fall 2021,Master of Public Policy,8948078,9485991,1933705,
+r-0156,crm,6031885,Ji-woo,Hsu,2004-09-26,jiwoo_hsu86@alumni.example.edu,(720) 555-0121,85804,undergraduate,Fall 2023,BS Computer Science,6031885,4087744,,
+r-0157,crm,5366631,Jing,Huang,2006-11-08,jingh75@home.example.net,(512) 555-0157,50037,undergraduate,Fall 2025,BS Data Science,5366631,,,
+r-0158,crm,3066894,Benjamin,Miller,2001-03-22,benjamin_miller61@inbox.example.com,(720) 555-0139,45967,undergraduate,Fall 2019,BS Finance,3066894,1363358,5037972,4361332
+r-0159,crm,8988612,Benjamin,Miller,1989-04-30,benjaminmiller71@post.example.org,(929) 555-0122,73340,graduate,Fall 2022,MBA (Part-Time),8988612,5856148,,
+r-0160,crm,9270565,Seo-yeon,Tanaka,2008-05-23,stanaka@mail.example.com,(832) 555-0175,57303,undergraduate,Fall 2026,BS Data Science,9270565,5616776,2800796,8127514
+r-0161,crm,3485821,Benjamin,Johnson-Lee,2002-01-10,johnsonlee.benjamin@alumni.example.edu,(917) 555-0167,84770,undergraduate,Fall 2020,BA Psychology,3485821,8668568,7533541,6079496
+r-0162,crm,1571826,Lan,Hsu,1998-03-29,hsu.lan@inbox.example.com,(305) 555-0123,49930,graduate,Fall 2023,MS Mechanical Engineering,1571826,,,
+r-0163,crm,1715242,Nicholas,Johnson-Lee,2000-11-21,nicholas.johnsonlee@inbox.example.com,(404) 555-0162,38859,graduate,Fall 2025,MBA (Part-Time),1715242,,3337125,8689839
+r-0164,crm,5645678,Neha,Rao,2002-11-30,nrao@alumni.example.edu,(832) 555-0162,22923,undergraduate,Fall 2021,BA Economics,5645678,3656077,9442389,9808972
+r-0165,crm,7553588,Ji-woo,Tran,2004-07-05,jiwoot97@alumni.example.edu,(619) 555-0199,72187,undergraduate,Fall 2022,BA Psychology,7553588,3927571,,6692359
+r-0166,crm,8708824,Stephen,Robinson,1994-03-07,stephenr75@inbox.example.com,(214) 555-0156,16387,graduate,Fall 2020,Master of Public Policy,8708824,,,6082320
+r-0167,crm,7609027,Seo-yeon,Lee,1992-08-02,slee@alumni.example.edu,(720) 555-0168,37843,graduate,Fall 2026,MS Computer Science,7609027,9115888,8914690,
+r-0168,crm,4026182,Aaliyah,Davis,2008-02-04,aaliyahd18@student.example.edu,(202) 555-0135,86970,undergraduate,Fall 2026,BS Biology,4026182,,,
+r-0169,crm,9815318,Xin,Wong,2006-07-25,xwong@student.example.edu,(214) 555-0151,68583,undergraduate,Fall 2024,BS Mechanical Engineering,9815318,6437103,,7774201
+r-0170,crm,2133636,Jing,Nguyen,2007-07-31,jnguyen@inbox.example.com,(971) 555-0150,29552,undergraduate,Fall 2025,BS Data Science,2133636,3670591,2782083,8992883
+r-0171,crm,6430103,Valentina,Pérez Soto,1988-01-10,valentinap25@home.example.net,(213) 555-0115,21708,graduate,Fall 2020,MS Data Science,6430103,,,
+r-0172,crm,4969777,Aditya,Iyer,2006-07-21,adityai39@mail.example.com,(773) 555-0185,86055,undergraduate,Fall 2024,BS Biology,4969777,3919201,,8047372
+r-0173,crm,2079947,Gabriela,Muñoz,2001-07-18,gabriela_munoz88@mail.example.com,(832) 555-0101,02057,undergraduate,Fall 2019,BA Psychology,2079947,5202421,2222751,7280082
+r-0174,crm,1494247,Margaret,Robinson,2008-06-25,margaretr27@home.example.net,(929) 555-0172,02111,undergraduate,Fall 2026,BS Biology,1494247,,8541520,4350987
+r-0175,crm,4283602,Valentina,Rodriguez,1998-11-04,valentina.rodriguez@inbox.example.com,(786) 555-0144,57281,graduate,Fall 2022,MS Finance,4283602,8340281,,3719411
+r-0176,crm,8282368,Gabriela,Ramírez Castillo,1988-03-31,gabrielar37@inbox.example.com,(503) 555-0166,80552,graduate,Fall 2020,MS Computer Science,8282368,,,1406730
+r-0177,crm,2614070,Gabriela,Ramírez Castillo,2007-07-27,gramirezcastillo@inbox.example.com,(929) 555-0101,48330,undergraduate,Fall 2025,BA Psychology,2614070,3358248,,7845563
+r-0178,crm,2207374,Andrés,Ramírez Castillo,2007-08-25,andresr80@home.example.net,(617) 555-0127,06221,undergraduate,Fall 2025,BS Computer Science,2207374,9860962,4480849,8947918
+r-0179,crm,9402873,Jing,Lee,2004-12-14,jingl97@home.example.net,(503) 555-0119,71306,undergraduate,Fall 2023,BA Psychology,9402873,3313134,,7310216
+r-0180,crm,2188961,Jing,Lee,2003-01-22,jingl84@post.example.org,(305) 555-0158,81255,undergraduate,Fall 2021,BS Computer Science,2188961,,9677962,2978495
+r-0181,crm,9367003,Matthew,Smith,2007-12-09,msmith@post.example.org,(929) 555-0192,34981,undergraduate,Fall 2026,BS Biology,9367003,6551912,5863655,
+r-0182,crm,5217487,Kavya,Iyer,2003-11-13,kiyer@mail.example.com,(206) 555-0163,60664,undergraduate,Fall 2022,BA Psychology,5217487,7004652,3648501,
+r-0183,crm,2254551,Aaliyah,White,2006-06-17,aaliyahw53@inbox.example.com,(415) 555-0104,73466,undergraduate,Fall 2024,BS Data Science,2254551,5049993,,
+r-0184,crm,9389396,María,Garcia,2003-04-05,maria_garcia11@post.example.org,(804) 555-0108,61961,undergraduate,Fall 2021,BS Mechanical Engineering,9389396,1950399,,
+r-0185,crm,8901711,Hannah,Meyer,2006-05-24,meyer.hannah@mail.example.com,(971) 555-0197,33130,undergraduate,Fall 2024,BS Biology,8901711,,,
+r-0186,crm,1541480,Jun,Iyer,2007-05-03,juniyer35@student.example.edu,(808) 555-0162,08851,undergraduate,Fall 2025,BS Biology,1541480,5376858,1996431,6529924
+r-0187,crm,2045698,Jun,Hsu,2006-10-10,jhsu@home.example.net,(804) 555-0109,78581,undergraduate,Fall 2025,BS Computer Science,2045698,2223258,,1593277
+r-0188,crm,6802325,Lan,Liu,2005-07-25,lan_liu21@inbox.example.com,(469) 555-0117,77639,undergraduate,Fall 2023,BA Economics,6802325,,,2352134
+r-0189,crm,9032452,Samuel,Haddad,2002-02-11,samuelh11@inbox.example.com,(702) 555-0190,92342,undergraduate,Fall 2020,BS Computer Science,9032452,,1700297,9331510
+r-0190,crm,9516186,Lucía,Martinez,2003-06-27,lucia.martinez@mail.example.com,(978) 555-0195,73106,undergraduate,Fall 2021,BA English,9516186,6876348,6090515,
+r-0191,crm,4821097,Malik,Miller,2005-07-25,malik.miller@inbox.example.com,(213) 555-0108,26920,undergraduate,Fall 2023,BS Finance,4821097,1928728,4291258,7365080
+r-0192,crm,1303581,Malik,Miller,2006-01-26,malik.miller@post.example.org,(415) 555-0145,29144,undergraduate,Fall 2024,BS Biology,1303581,,7328832,
+r-0193,crm,8209482,Camila,Lopez,2000-08-23,lopez.camila@inbox.example.com,(202) 555-0111,37671,undergraduate,Fall 2018,BS Data Science,8209482,,,2979586
+r-0194,crm,7169127,Jun,Tran,2000-12-04,jtran@post.example.org,(786) 555-0134,24569,undergraduate,Fall 2019,BS Computer Science,7169127,6756692,1971778,2543349
+r-0195,crm,1168605,Sofía,Rodriguez,2004-12-02,rodriguez.sofia@post.example.org,(202) 555-0197,29759,undergraduate,Fall 2023,BS Data Science,1168605,9996238,,
+r-0196,crm,1249956,Caleb,Lee,2000-01-01,lee.caleb@mail.example.com,(971) 555-0139,24011,undergraduate,Fall 2018,BS Finance,1249956,,1954349,3125939
+r-0197,crm,8357746,Leah,Lee,2000-01-01,llee@mail.example.com,(971) 555-0139,24011,undergraduate,Fall 2018,BS Biology,8357746,1733490,5097740,
+r-0198,crm,3176277,Joaquín,Martinez,1997-10-09,jmartinez@student.example.edu,(917) 555-0183,42587,graduate,Fall 2026,MBA (Part-Time),3176277,,3053134,
+r-0199,crm,2281408,Andrés,Hernández Ruiz,1989-09-01,andreshernandezruiz77@inbox.example.com,(804) 555-0198,75382,graduate,Fall 2022,MBA (Full-Time),2281408,4453773,6988766,
+r-0200,crm,4695807,Chloé,White,2004-10-11,chloewhite01@home.example.net,(214) 555-0190,88822,undergraduate,Fall 2023,BA Psychology,4695807,6078780,,
+r-0201,crm,5910412,Lan,Rao,1997-12-23,lanr97@home.example.net,(971) 555-0148,14295,graduate,Fall 2026,Master of Public Policy,5910412,,5488496,9446412
+r-0202,crm,2751175,William,Walker,2003-03-10,walker.william@alumni.example.edu,(404) 555-0148,22091,undergraduate,Fall 2021,BA Economics,2751175,7892648,,
+r-0203,crm,5693994,Stephen,Kowalski,1999-11-25,stephen.kowalski@student.example.edu,(469) 555-0152,92383,undergraduate,Fall 2018,BS Mechanical Engineering,5693994,3300684,,6116030
+r-0204,crm,4536127,Isabella,Lewis,1996-05-22,isabella.lewis@student.example.edu,(303) 555-0103,28126,graduate,Fall 2025,MBA (Part-Time),4536127,3381714,4944411,
+r-0205,crm,8612879,Chloé,Harris,2007-05-30,chloe_harris33@home.example.net,(773) 555-0148,49419,undergraduate,Fall 2025,BS Biology,8612879,,1566334,7445414
+r-0206,crm,6040091,Andrés,Pérez Soto,2006-11-28,andres_perezsoto49@alumni.example.edu,(808) 555-0196,78297,undergraduate,Fall 2025,BA English,6040091,,5682394,
+r-0207,crm,7441381,Divya,Rao,2006-08-15,divyarao96@mail.example.com,(919) 555-0173,68741,undergraduate,Fall 2024,BS Biology,7441381,7418764,1745169,7364050
+r-0208,crm,4094168,Abigail,Reddy,1994-04-22,areddy@home.example.net,(713) 555-0193,09784,graduate,Fall 2025,MBA (Full-Time),4094168,,,
+r-0209,crm,1525229,José,García López,2008-07-06,jgarcialopez@mail.example.com,(808) 555-0119,20425,undergraduate,Fall 2026,BA Economics,1525229,6835191,,
+r-0210,crm,6640806,Mei,Tran,2001-04-17,meitran50@mail.example.com,(619) 555-0151,19856,undergraduate,Fall 2019,BS Data Science,6640806,,,
+r-0211,crm,4633007,Jessica,Smith-Richards,2000-06-25,smithrichards.jessica@post.example.org,(702) 555-0195,59080,graduate,Fall 2025,Master of Public Policy,4633007,,8282586,
+r-0212,crm,1958290,Samuel,O'Brien,1999-08-04,obrien.samuel@student.example.edu,(919) 555-0120,09601,graduate,Fall 2026,MS Finance,1958290,,,
+r-0213,crm,5822081,Robert,Jackson,1994-08-07,robertj50@post.example.org,(773) 555-0190,27098,graduate,Fall 2023,MS Finance,5822081,,,9705913
+r-0214,crm,5363765,Sofía,García López,2004-06-10,sgarcialopez@post.example.org,(978) 555-0144,46122,undergraduate,Fall 2022,BS Biology,5363765,7397002,4996784,1254735
+r-0215,crm,5709366,Hao,Huang,1994-12-13,huang.hao@home.example.net,(213) 555-0199,90418,graduate,Fall 2023,MBA (Full-Time),5709366,,,5193173
+r-0216,crm,5963118,Aiden,Robinson,1999-01-28,aiden_robinson66@post.example.org,(857) 555-0132,29602,graduate,Fall 2025,MS Data Science,5963118,7620309,5601485,5202915
+r-0217,crm,1207016,Imani,Meyer,2007-04-10,imeyer@post.example.org,(303) 555-0161,09368,undergraduate,Fall 2025,BA Psychology,1207016,6385308,,
+r-0218,crm,8445874,Sofía,Garcia,1995-02-07,sgarcia@mail.example.com,(713) 555-0187,19341,graduate,Fall 2026,MS Mechanical Engineering,8445874,8380453,1620820,
+r-0219,crm,9056551,William,Jackson,2004-01-04,jackson.william@alumni.example.edu,(971) 555-0181,63356,undergraduate,Fall 2022,BA Psychology,9056551,,,2334575
+r-0220,crm,5637988,Noah,Moore,1994-07-18,nmoore@post.example.org,(512) 555-0145,30273,graduate,Fall 2026,MS Mechanical Engineering,5637988,,,
+r-0221,crm,8389348,Christopher,Jones,2004-07-02,cjones@mail.example.com,(786) 555-0167,40107,undergraduate,Fall 2022,BS Data Science,8389348,5632933,9303529,3927545
+r-0222,crm,3464602,Neha,Ramírez Castillo,2005-06-03,neharamirezcastillo35@home.example.net,(713) 555-0181,08604,undergraduate,Fall 2023,BS Computer Science,3464602,,,1645952
+r-0223,crm,4091294,Jing,Krishnan,2003-10-17,krishnan.jing@student.example.edu,(212) 555-0104,70964,undergraduate,Fall 2022,BA English,4091294,,,1703897
+r-0224,crm,4824407,Victoria,Davis,2007-06-08,victoria_davis17@home.example.net,(702) 555-0137,60760,undergraduate,Fall 2025,BA Psychology,4824407,5346217,,6927978
+r-0225,crm,1750496,Vikram,Hernández Ruiz,1999-11-05,vikramh48@student.example.edu,(919) 555-0121,17144,graduate,Fall 2022,MS Finance,1750496,,2299884,2898888
+r-0226,crm,9573753,José,Garcia,2003-08-08,joseg60@mail.example.com,(305) 555-0153,59238,graduate,Fall 2025,MS Data Science,9573753,4423255,7230376,
+r-0227,crm,7978813,Diego,Shah,1991-09-09,diego.shah@student.example.edu,(312) 555-0153,14752,graduate,Fall 2023,MS Computer Science,7978813,8155068,,6478441
+r-0228,crm,7044611,Aiden,Harris,1998-09-06,aiden_harris26@alumni.example.edu,(808) 555-0137,22021,graduate,Fall 2026,MBA (Full-Time),7044611,7847411,,5933559
+r-0229,crm,1522734,Imani,Smith-Richards,2002-12-14,ismithrichards@post.example.org,(206) 555-0192,95841,undergraduate,Fall 2021,BA Economics,1522734,1748441,3517643,
+r-0230,crm,1428411,Imani,Smith-Richards,1990-07-04,ismithrichards@inbox.example.com,(303) 555-0197,07015,graduate,Fall 2023,MBA (Full-Time),1428411,4548039,,9525883
+r-0231,crm,6772247,Madison,Clark,1994-05-31,madison_clark88@post.example.org,(305) 555-0151,53462,graduate,Fall 2021,MS Data Science,6772247,,1546929,
+r-0232,crm,3517835,Jing,Taylor,2007-12-29,jingt87@post.example.org,(832) 555-0123,81128,undergraduate,Fall 2026,BS Data Science,3517835,2316088,,
+r-0233,crm,4767844,Arjun,Rao,2005-03-25,arjunr66@student.example.edu,(212) 555-0190,89858,undergraduate,Fall 2023,BA English,4767844,,,
+r-0234,crm,8014220,Arjun,Rao,1993-10-23,arjun.rao@alumni.example.edu,(202) 555-0101,85332,graduate,Fall 2024,MBA (Part-Time),8014220,3034109,,1862877
+r-0235,crm,8924368,Jun,Wong,2004-10-07,jun.wong@home.example.net,(786) 555-0151,31802,undergraduate,Fall 2023,BA Economics,8924368,,,4271952
+r-0236,crm,5916819,Chloé,Johnson,2005-11-20,chloej83@alumni.example.edu,(978) 555-0100,12914,undergraduate,Fall 2024,BS Mechanical Engineering,5916819,,7072764,6281742
+r-0237,crm,2936374,Hao,Liu,2007-01-02,hao.liu@mail.example.com,(773) 555-0191,60315,undergraduate,Fall 2025,BA Economics,2936374,,7877413,6905321
+r-0238,crm,9483289,Aditya,Singh,1995-12-24,adityasingh13@home.example.net,(312) 555-0191,98323,graduate,Fall 2020,MS Mechanical Engineering,9483289,7078334,,
+r-0239,crm,8532433,Vikram,Reddy,1993-08-09,vikram_reddy64@student.example.edu,(305) 555-0198,60049,graduate,Fall 2021,MS Data Science,8532433,,3101870,
+r-0240,crm,5109477,Priya,Reddy,1993-08-09,preddy@home.example.net,(305) 555-0198,60049,graduate,Fall 2021,MBA (Full-Time),5109477,,3317607,
+r-0241,crm,5813134,Ananya,Singh,2000-06-23,asingh@alumni.example.edu,(808) 555-0177,92753,graduate,Fall 2024,MS Mechanical Engineering,5813134,2979107,8063586,3489714
+r-0242,crm,9291304,Ananya,Iyer,2001-09-03,aiyer@student.example.edu,(415) 555-0164,72106,graduate,Fall 2026,MS Mechanical Engineering,9291304,,,
+r-0243,crm,8618016,Diego,Pérez Soto,2000-01-29,diego.perezsoto@home.example.net,(212) 555-0166,14956,graduate,Fall 2026,MBA (Full-Time),8618016,3026500,8882947,
+r-0244,crm,3120605,Min,Wong,2003-04-03,minw78@post.example.org,(503) 555-0196,71933,undergraduate,Fall 2021,BS Computer Science,3120605,,,3800715
+r-0245,crm,2224983,Hiroshi,Chen,1992-02-16,hiroshichen01@mail.example.com,(808) 555-0187,41981,graduate,Fall 2020,MS Computer Science,2224983,9880342,,
+r-0246,crm,6945304,Yuki,Kim,1994-05-24,yukik22@student.example.edu,(469) 555-0137,59828,graduate,Fall 2025,MBA (Part-Time),6945304,5050605,,6647890
+r-0247,crm,2808110,Abigail,Harris,2007-04-24,abigail.harris@mail.example.com,(212) 555-0142,62123,undergraduate,Fall 2025,BS Biology,2808110,,6955200,
+r-0248,crm,7859779,Mei,Kim,2006-12-06,kim.mei@alumni.example.edu,(512) 555-0123,69237,undergraduate,Fall 2025,BA Economics,7859779,,,9004511
+r-0249,crm,3258306,Kavya,Iyer,2007-12-05,kavyaiyer85@mail.example.com,(858) 555-0171,99584,undergraduate,Fall 2026,BS Computer Science,3258306,,,9545877
+r-0250,crm,2405754,José,Gonzalez,2008-07-05,gonzalez.jose@mail.example.com,(786) 555-0132,71810,undergraduate,Fall 2026,BS Mechanical Engineering,2405754,1130589,,8608923
+r-0251,crm,7364849,Stephen,Taylor-Brooks,2002-11-30,stephentaylorbrooks85@inbox.example.com,(971) 555-0100,83174,undergraduate,Fall 2021,BA Economics,7364849,3964907,,2625688
+r-0252,crm,4896735,Liam,Kowalski,2007-09-16,liamkowalski11@mail.example.com,(313) 555-0103,61192,undergraduate,Fall 2026,BA Psychology,4896735,6722997,9685189,
+r-0253,crm,9526649,Sofía,Peña,2000-08-09,pena.sofia@alumni.example.edu,(713) 555-0102,52053,undergraduate,Fall 2018,BA Economics,9526649,,6415686,3993320
+r-0254,crm,3402439,Aaliyah,Hsu,2008-02-19,aaliyahh17@inbox.example.com,(804) 555-0184,05040,undergraduate,Fall 2026,BS Finance,3402439,4534635,5668364,6274209
+r-0255,crm,2668771,Diego,Zhang,2007-06-30,diegozhang70@alumni.example.edu,(215) 555-0100,76068,undergraduate,Fall 2025,BS Data Science,2668771,3778181,5594415,4751945
+r-0256,crm,3840731,Emily,Taylor-Brooks,2003-10-22,taylorbrooks.emily@student.example.edu,(617) 555-0124,16024,undergraduate,Fall 2022,BS Biology,3840731,5352496,,
+r-0257,crm,4886854,Katherine,Jackson,1997-03-03,katherinejackson36@mail.example.com,(312) 555-0185,86915,graduate,Fall 2024,MBA (Part-Time),4886854,,4470251,9534539
+r-0258,crm,3832873,Hannah,Thomas,2006-03-24,hannaht94@inbox.example.com,(818) 555-0121,01634,undergraduate,Fall 2024,BA Psychology,3832873,1666811,,4273782
+r-0259,crm,1111821,Rebecca,Haddad,2007-12-27,rhaddad@post.example.org,(978) 555-0113,24039,undergraduate,Fall 2026,BA Economics,1111821,1432471,5728448,
+r-0260,crm,8155525,Wei,Zhang,1990-11-03,weizhang69@alumni.example.edu,(503) 555-0104,73299,graduate,Fall 2025,MS Finance,8155525,,,
+r-0261,crm,5948298,Caleb,Lewis,2007-07-17,caleblewis30@student.example.edu,(804) 555-0146,66821,undergraduate,Fall 2025,BS Computer Science,5948298,,,
+r-0262,crm,3012269,Ethan,Thomas,1997-08-12,ethan.thomas@mail.example.com,(512) 555-0197,64917,graduate,Fall 2024,MBA (Part-Time),3012269,8252219,2457333,
+r-0263,crm,5671669,Joaquín,Muñoz,1988-03-20,munoz.joaquin@post.example.org,(303) 555-0190,69338,graduate,Fall 2020,MS Mechanical Engineering,5671669,,6934456,
+r-0264,crm,4731953,Sophia,Jones,2006-05-10,jones.sophia@home.example.net,(929) 555-0151,47256,undergraduate,Fall 2024,BA Psychology,4731953,,9507058,8607864
+r-0265,crm,9604096,Aaliyah,Martin,2003-10-29,aaliyahm61@post.example.org,(305) 555-0184,31192,undergraduate,Fall 2022,BS Data Science,9604096,,6281634,
+r-0266,crm,1643521,Emily,Anderson,2003-10-15,anderson.emily@mail.example.com,(919) 555-0105,76009,undergraduate,Fall 2022,BS Biology,1643521,9745909,1597875,
+r-0267,crm,1133724,José,Hernández Ruiz,2000-05-14,hernandezruiz.jose@home.example.net,(832) 555-0177,62790,graduate,Fall 2023,Master of Public Policy,1133724,7311740,,4282937
+r-0268,crm,5450761,Andrés,Ibáñez,1999-12-18,andres.ibanez@inbox.example.com,(857) 555-0176,78411,undergraduate,Fall 2018,BA Economics,5450761,9128681,,
+r-0269,crm,5741235,Ji-woo,Patel,1991-07-03,jiwoop99@alumni.example.edu,(214) 555-0161,87428,graduate,Fall 2025,MBA (Part-Time),5741235,2488335,,
+r-0270,crm,4593496,Joaquín,Hernández Ruiz,2004-12-29,jhernandezruiz@home.example.net,(303) 555-0154,18549,undergraduate,Fall 2023,BS Mechanical Engineering,4593496,2128456,4498837,
+r-0271,crm,1651169,Matthew,Smith,2004-08-29,matthew_smith13@home.example.net,(786) 555-0183,27925,undergraduate,Fall 2022,BA Psychology,1651169,5413646,,
+r-0272,crm,4937877,Xin,Wong,1999-02-02,xwong@post.example.org,(978) 555-0171,64239,graduate,Fall 2024,MBA (Part-Time),4937877,,4020978,
+r-0273,crm,4890524,Gabriela,Martinez,1992-05-07,martinez.gabriela@inbox.example.com,(832) 555-0189,22207,graduate,Fall 2025,MBA (Full-Time),4890524,,,7580192
+r-0274,crm,6991611,José,Pérez Soto,2003-06-19,jose.perezsoto@mail.example.com,(858) 555-0176,58066,undergraduate,Fall 2021,BA Economics,6991611,5956278,2885212,
+r-0275,crm,5819613,Vikram,Iyer,1991-06-04,vikram.iyer@student.example.edu,(917) 555-0156,02404,graduate,Fall 2025,MBA (Part-Time),5819613,8502316,8128056,8796975
+r-0276,crm,6350354,Gabriela,Martinez,1992-09-01,gabriela_martinez85@home.example.net,(404) 555-0111,37168,graduate,Fall 2024,Master of Public Policy,6350354,,7678830,
+r-0277,crm,9115789,Gabriela,Rodriguez,2003-02-05,rodriguez.gabriela@alumni.example.edu,(720) 555-0144,37243,undergraduate,Fall 2021,BA English,9115789,,,
+r-0278,crm,4940297,Alejandro,Rodriguez,1995-11-12,arodriguez@alumni.example.edu,(617) 555-0188,59035,graduate,Fall 2026,MS Data Science,4940297,5495016,,
+r-0279,crm,7861979,Natalie,Johnson,2002-04-27,johnson.natalie@post.example.org,(512) 555-0186,92905,undergraduate,Fall 2020,BA English,7861979,6422262,6328751,8414716
+r-0280,crm,8133660,Rebecca,Muñoz,2002-05-19,rebeccam30@home.example.net,(619) 555-0123,98801,undergraduate,Fall 2020,BA English,8133660,1916595,4673341,1765519
+r-0281,crm,6175949,Ji-woo,Xu,2002-09-27,jiwoo_xu79@home.example.net,(917) 555-0178,01869,undergraduate,Fall 2021,BS Computer Science,6175949,4712966,,4459475
+r-0282,crm,2850788,Lucía,Ramírez Castillo,1997-11-10,ramirezcastillo.lucia@home.example.net,(312) 555-0106,69910,graduate,Fall 2023,Master of Public Policy,2850788,,,1334200
+r-0283,crm,1354296,Min,Xu,1991-08-28,xu.min@alumni.example.edu,(212) 555-0186,28624,graduate,Fall 2024,MS Data Science,1354296,,6591646,
+r-0284,crm,2064762,Andrew,Washington,1999-12-21,andrew_washington51@post.example.org,(818) 555-0126,55932,graduate,Fall 2024,MS Mechanical Engineering,2064762,,,4329267
+r-0285,crm,3633903,Ethan,Davis,1996-01-24,ethandavis19@student.example.edu,(786) 555-0125,20117,graduate,Fall 2026,Master of Public Policy,3633903,,4847593,3707912
+r-0286,crm,7272664,Leah,Walker,1992-11-15,leah_walker27@inbox.example.com,(202) 555-0150,13973,graduate,Fall 2023,MS Mechanical Engineering,7272664,4617421,,1228856
+r-0287,crm,1605237,Rebecca,Meyer,2008-04-23,meyer.rebecca@post.example.org,(720) 555-0102,54971,undergraduate,Fall 2026,BA Economics,1605237,,,9413762
+r-0288,crm,7676281,Jennifer,Taylor-Brooks,2008-07-23,jtaylorbrooks@student.example.edu,(786) 555-0178,38556,undergraduate,Fall 2026,BS Finance,7676281,,5749457,4858847
+r-0289,crm,5149152,Katherine,Huang,2006-09-03,katherineh46@post.example.org,(619) 555-0177,85495,undergraduate,Fall 2025,BS Data Science,5149152,3074382,,7723485
+r-0290,crm,3201056,Nicholas,Anderson,1991-09-09,anderson.nicholas@mail.example.com,(214) 555-0126,22878,graduate,Fall 2025,MS Data Science,3201056,,,
+r-0291,crm,2283911,Nicholas,Anderson,2007-07-20,nicholasanderson36@student.example.edu,(786) 555-0139,31063,undergraduate,Fall 2025,BA English,2283911,7968920,3547579,7561970
+r-0292,crm,4259545,Joseph,Liu,1994-04-15,joseph_liu75@alumni.example.edu,(978) 555-0156,18710,graduate,Fall 2024,MS Mechanical Engineering,4259545,,,
+r-0293,crm,8132878,Camila,Pérez Soto,2004-09-01,cperezsoto@home.example.net,(858) 555-0169,30771,undergraduate,Fall 2022,BA Economics,8132878,1393122,8699159,5433714
+r-0294,crm,8908785,Min,Tran,2006-12-24,tran.min@post.example.org,(858) 555-0138,02198,undergraduate,Fall 2025,BS Data Science,8908785,8206394,7817098,9109259
+r-0295,crm,5771825,Mateo,Hernández Ruiz,1996-05-12,mhernandezruiz@alumni.example.edu,(818) 555-0180,32400,graduate,Fall 2024,MS Computer Science,5771825,,,1288778
+r-0296,crm,9338861,Lucía,Martínez-Vega,2003-12-03,lmartinezvega@student.example.edu,(857) 555-0179,60346,undergraduate,Fall 2022,BS Mechanical Engineering,9338861,,,
+r-0297,crm,2817044,María,Martínez-Vega,2003-12-03,maria_martinezvega53@inbox.example.com,(857) 555-0179,60346,undergraduate,Fall 2022,BS Finance,2817044,1417616,4894252,8999482
+r-0298,crm,2827851,Jun,Garcia,2001-04-28,jung98@home.example.net,(858) 555-0123,26192,undergraduate,Fall 2019,BS Mechanical Engineering,2827851,,2403154,3839639
+r-0299,crm,4484322,Natalie,Davis,2008-01-03,natalied05@inbox.example.com,(786) 555-0187,41909,undergraduate,Fall 2026,BA Psychology,4484322,,5193784,7764490
+r-0300,crm,8944257,Leah,Meyer,2001-07-06,leah.meyer@mail.example.com,(602) 555-0181,57907,graduate,Fall 2026,MS Finance,8944257,4899524,9278176,6225347
+r-0301,crm,6668492,William,Washington,1988-07-18,williamw97@student.example.edu,(602) 555-0120,66526,graduate,Fall 2022,MBA (Full-Time),6668492,,7820513,
+r-0302,crm,5498724,William,Washington,2004-11-20,williamw45@mail.example.com,(720) 555-0156,97101,undergraduate,Fall 2023,BA English,5498724,,,
+r-0303,crm,9385512,William,Okafor,2006-12-25,okafor.william@post.example.org,(469) 555-0172,25462,undergraduate,Fall 2025,BA Psychology,9385512,4955049,9103333,2366240
+r-0304,crm,2762343,Jonathan,Harris,2003-09-30,harris.jonathan@mail.example.com,(919) 555-0148,97162,undergraduate,Fall 2022,BS Biology,2762343,2300308,1228581,3038057
+r-0305,crm,3788322,Hao,Tran,1996-03-20,hao.tran@mail.example.com,(808) 555-0182,43209,graduate,Fall 2022,MBA (Full-Time),3788322,2906975,8116596,9801144
+r-0306,crm,9173748,William,Smith-Richards,2002-10-01,williams77@mail.example.com,(786) 555-0184,65214,undergraduate,Fall 2021,BS Mechanical Engineering,9173748,8015348,5978656,5936253
+r-0307,crm,5548431,Arjun,Patel,2008-02-02,arjunpatel09@student.example.edu,(202) 555-0178,35841,undergraduate,Fall 2026,BS Computer Science,5548431,7234947,,5868694
+r-0308,crm,9778699,Arjun,Patel,2004-10-16,patel.arjun@student.example.edu,(415) 555-0171,99199,undergraduate,Fall 2023,BS Data Science,9778699,,,
+r-0309,crm,7228596,Natalie,Kowalski,1997-11-24,nkowalski@inbox.example.com,(804) 555-0164,45239,graduate,Fall 2022,MS Mechanical Engineering,7228596,5215097,4533569,
+r-0310,crm,3270615,Joaquín,Peña,1991-03-20,jpena@home.example.net,(602) 555-0172,72517,graduate,Fall 2024,MBA (Part-Time),3270615,8950226,7984404,8893570
+r-0311,crm,2124878,Olivia,Lewis,2007-03-31,lewis.olivia@student.example.edu,(512) 555-0127,42276,undergraduate,Fall 2025,BS Computer Science,2124878,,4148654,2574505
+r-0312,crm,8693923,Natalie,Anderson,2001-12-28,nataliea27@alumni.example.edu,(512) 555-0132,40362,undergraduate,Fall 2020,BA Economics,8693923,2025218,,2120248
+r-0313,crm,6879622,Lan,Xu,2004-11-10,lanxu55@post.example.org,(786) 555-0110,08330,undergraduate,Fall 2023,BA Psychology,6879622,,,1237053
+r-0314,crm,4231974,Vikram,Walker,2001-04-06,walker.vikram@home.example.net,(512) 555-0119,07622,undergraduate,Fall 2019,BS Data Science,4231974,8149873,,7765720
+r-0315,crm,5273985,Rebecca,Schmidt,2006-01-22,rebeccas50@alumni.example.edu,(312) 555-0197,18678,undergraduate,Fall 2024,BS Finance,5273985,,,3557213
+r-0316,crm,2727655,Sanjay,Shah,2005-09-16,sshah@home.example.net,(214) 555-0114,89048,undergraduate,Fall 2024,BS Data Science,2727655,,5411361,3125741
+r-0317,crm,9763038,Min,Nguyen,2000-06-18,min.nguyen@student.example.edu,(469) 555-0187,49998,undergraduate,Fall 2018,BS Biology,9763038,,,5651273
+r-0318,crm,8942448,Wei,Xu,2006-03-16,wxu@inbox.example.com,(503) 555-0194,71518,undergraduate,Fall 2024,BA English,8942448,1044808,,
+r-0319,crm,2532401,Priya,Patel,2003-05-22,priyap34@mail.example.com,(619) 555-0106,61944,undergraduate,Fall 2021,BS Computer Science,2532401,,,8976962
+r-0320,crm,1004141,Wei,Park,2005-09-03,park.wei@inbox.example.com,(303) 555-0140,64526,undergraduate,Fall 2024,BA Economics,1004141,1875589,8376757,8913629
+r-0321,crm,6487648,Mei,Park,2005-09-03,park.wei@inbox.example.com,(303) 555-0140,64526,undergraduate,Fall 2024,BA Economics,6487648,2967908,7597584,7468117
+r-0322,crm,8960419,Sophia,Johnson,2001-06-16,sophiaj66@mail.example.com,(718) 555-0150,87106,graduate,Fall 2026,MBA (Part-Time),8960419,9757466,2311972,
+r-0323,crm,4588635,Sofía,García López,2007-10-28,garcialopez.sofia@inbox.example.com,(718) 555-0157,72072,undergraduate,Fall 2026,BS Biology,4588635,,,
+r-0324,crm,3397195,Jasmine,Okafor-Grant,1990-06-19,jokaforgrant@alumni.example.edu,(404) 555-0140,09889,graduate,Fall 2024,MS Computer Science,3397195,,,5203347
+r-0325,crm,3017289,Michael,O'Brien,1989-10-10,obrien.michael@inbox.example.com,(619) 555-0119,25633,graduate,Fall 2023,MBA (Full-Time),3017289,,6841499,7135212
+r-0326,crm,8819455,Camila,Hernandez,2002-07-23,camila_hernandez47@student.example.edu,(858) 555-0117,66841,undergraduate,Fall 2020,BS Finance,8819455,,8114847,4204180
+r-0327,crm,7416570,William,Smith,2000-09-23,williams62@inbox.example.com,(469) 555-0196,27813,graduate,Fall 2026,MBA (Full-Time),7416570,1179053,7056430,1094196
+r-0328,crm,6207491,Anthony,Williams,2008-03-25,anthony.williams@alumni.example.edu,(804) 555-0178,98317,undergraduate,Fall 2026,BS Computer Science,6207491,7188568,,1218011
+r-0329,crm,5580646,Gabriela,Patel,2006-03-30,patel.gabriela@post.example.org,(646) 555-0159,22822,undergraduate,Fall 2024,BS Data Science,5580646,5612919,,5245272
+r-0330,crm,5599873,María,Rodriguez,2006-09-10,mariar75@mail.example.com,(804) 555-0152,43397,undergraduate,Fall 2025,BS Finance,5599873,,,
+r-0331,crm,8898869,Margaret,Taylor,1998-09-05,taylor.margaret@alumni.example.edu,(832) 555-0181,48572,graduate,Fall 2022,MBA (Full-Time),8898869,,,8943146
+r-0332,crm,2742939,Noah,Taylor,1993-06-17,ntaylor@student.example.edu,(404) 555-0118,24445,graduate,Fall 2025,Master of Public Policy,2742939,1483804,,
+r-0333,crm,3968018,Aditya,Shah,2003-10-19,aditya_shah00@home.example.net,(617) 555-0101,61116,graduate,Fall 2026,MS Data Science,3968018,,8039259,
+r-0334,crm,3003648,Valentina,Muñoz,2007-04-29,valentinam07@mail.example.com,(978) 555-0135,82234,undergraduate,Fall 2025,BA English,3003648,2045647,5655311,
+r-0335,crm,4257839,Ethan,Robinson,2003-07-08,robinson.ethan@alumni.example.edu,(808) 555-0122,22147,undergraduate,Fall 2021,BS Mechanical Engineering,4257839,,,6309658
+r-0336,crm,3838932,Divya,Patel,2005-02-25,divyap15@post.example.org,(786) 555-0108,57011,undergraduate,Fall 2023,BA Economics,3838932,,,
+r-0337,crm,9662755,Samuel,Brown,2007-10-15,brown.samuel@home.example.net,(929) 555-0111,64395,undergraduate,Fall 2026,BS Mechanical Engineering,9662755,7764121,2031520,9414204
+r-0338,crm,3474873,Divya,Rao,2003-10-25,divyar59@mail.example.com,(512) 555-0190,39075,undergraduate,Fall 2022,BA English,3474873,,8438998,4333354
+r-0339,crm,9480309,Hannah,O'Brien,2005-10-10,hobrien@student.example.edu,(503) 555-0101,84968,undergraduate,Fall 2024,BA English,9480309,1054096,6883514,8822415
+r-0340,crm,2444438,Jing,Liu,2002-10-15,jingl04@student.example.edu,(415) 555-0124,44322,undergraduate,Fall 2021,BA Psychology,2444438,,2950547,
+r-0341,crm,4061858,Jun,Tanaka,1991-04-01,jtanaka@inbox.example.com,(713) 555-0171,71240,graduate,Fall 2021,MBA (Full-Time),4061858,,1337345,
+r-0342,crm,1175132,Jun,Tanaka,2007-11-14,jun.tanaka@post.example.org,(786) 555-0123,79013,undergraduate,Fall 2026,BA Economics,1175132,7283563,5139478,4205892
+r-0343,crm,3226920,Alexander,White,2008-03-31,alexanderwhite47@mail.example.com,(503) 555-0167,40626,undergraduate,Fall 2026,BS Biology,3226920,7363773,,3355958
+r-0344,crm,6293899,Zoë,Thomas,2007-12-08,zoethomas66@mail.example.com,(702) 555-0199,43905,undergraduate,Fall 2026,BS Biology,6293899,4158231,4342434,5948143
+r-0345,crm,5351239,Hiroshi,Chang,2002-03-15,chang.hiroshi@student.example.edu,(857) 555-0105,14514,graduate,Fall 2025,MS Computer Science,5351239,,9218917,7100417
+r-0346,crm,6852886,Sofía,Hernandez,2007-01-19,hernandez.sofia@post.example.org,(305) 555-0134,20572,undergraduate,Fall 2025,BS Biology,6852886,,,
+r-0347,crm,3860089,Margaret,Lewis,2004-07-19,margaret.lewis@inbox.example.com,(718) 555-0169,59150,undergraduate,Fall 2022,BS Computer Science,3860089,7470648,4534335,
+r-0348,crm,8278852,Aiden,Okafor,2005-05-23,aiden_okafor59@mail.example.com,(971) 555-0110,62040,undergraduate,Fall 2023,BS Biology,8278852,5843397,9451778,5512234
+r-0349,crm,2522658,Yuki,Huang,2008-04-22,yuki.huang@post.example.org,(773) 555-0150,25033,undergraduate,Fall 2026,BA Psychology,2522658,4535328,8846505,2934382
+r-0350,crm,9674320,Joseph,Allen,2004-07-11,allen.joseph@alumni.example.edu,(804) 555-0191,15023,undergraduate,Fall 2022,BA Psychology,9674320,,3345711,6418889
+r-0351,crm,7245868,Anthony,Washington,2005-09-11,anthonyw22@alumni.example.edu,(818) 555-0155,75346,undergraduate,Fall 2024,BA Psychology,7245868,,,
+r-0352,crm,6408505,Yuki,Singh,2008-06-03,ysingh@student.example.edu,(702) 555-0151,10124,undergraduate,Fall 2026,BA Economics,6408505,,,
+r-0353,crm,1132511,Daniel,Smith,1995-12-04,dsmith@home.example.net,(646) 555-0149,81685,graduate,Fall 2025,MS Computer Science,1132511,8977497,2681206,7006319
+r-0354,crm,6138452,Seo-yeon,Tanaka,2002-11-07,tanaka.seoyeon@inbox.example.com,(212) 555-0178,67903,graduate,Fall 2026,MS Data Science,6138452,4123258,,8657887
+r-0355,crm,8297560,Noah,Allen,2005-08-17,noah_allen91@student.example.edu,(602) 555-0155,93042,undergraduate,Fall 2023,BS Data Science,8297560,,5086740,7261504
+r-0356,crm,6668656,Valentina,Singh,1990-06-29,valentinas62@mail.example.com,(312) 555-0101,10404,graduate,Fall 2022,MS Mechanical Engineering,6668656,7730232,4930952,
+r-0357,crm,9505390,Arjun,Rao,1996-10-17,arjunrao57@alumni.example.edu,(415) 555-0158,67771,graduate,Fall 2025,MS Data Science,9505390,8145319,,
+r-0358,crm,7723471,Camila,Hernández Ruiz,2000-09-13,chernandezruiz@mail.example.com,(971) 555-0173,49100,undergraduate,Fall 2019,BS Computer Science,7723471,,3791472,
+r-0359,crm,9792694,Camila,Hernández Ruiz,2002-10-24,chernandezruiz@student.example.edu,(214) 555-0131,62926,undergraduate,Fall 2021,BA Economics,9792694,3341247,6589281,
+r-0360,crm,1902615,Joaquín,Garcia,2007-01-04,garcia.joaquin@post.example.org,(718) 555-0153,47258,undergraduate,Fall 2025,BS Mechanical Engineering,1902615,,3373320,
+r-0361,crm,8695935,José,García López,2002-04-14,jgarcialopez@inbox.example.com,(213) 555-0136,64539,undergraduate,Fall 2020,BA Economics,8695935,8727379,3474488,3886829
+r-0362,crm,6054678,Christopher,Thomas,2000-04-21,christopherthomas04@alumni.example.edu,(602) 555-0162,24700,graduate,Fall 2024,Master of Public Policy,6054678,4096967,4411176,5105930
+r-0363,crm,3586005,Yuki,Tanaka,1993-10-10,yuki.tanaka@post.example.org,(404) 555-0126,76728,graduate,Fall 2023,MS Mechanical Engineering,3586005,,,9008504
+r-0364,crm,3673110,Yuki,Tanaka,2007-02-14,yukit48@mail.example.com,(858) 555-0133,20026,undergraduate,Fall 2025,BS Data Science,3673110,8898724,,4565022
+r-0365,crm,8923978,Jayden,Williams,2007-03-04,jwilliams@post.example.org,(818) 555-0178,86468,undergraduate,Fall 2025,BS Mechanical Engineering,8923978,,,
+r-0366,crm,2607674,Lan,Wang,2001-03-06,wang.lan@mail.example.com,(713) 555-0170,02387,undergraduate,Fall 2019,BS Computer Science,2607674,6341139,,6488025
+r-0367,crm,5751216,Robert,Brown,1999-10-31,robertb84@alumni.example.edu,(305) 555-0190,16726,graduate,Fall 2025,MBA (Full-Time),5751216,,,7607712
+r-0368,crm,9960965,Arjun,Iyer,2007-07-25,aiyer@post.example.org,(857) 555-0135,56966,undergraduate,Fall 2025,BA Psychology,9960965,9192471,,
+r-0369,crm,1451244,Elizabeth,Harris,2004-01-19,elizabeth_harris69@mail.example.com,(804) 555-0122,85605,undergraduate,Fall 2022,BS Finance,1451244,3989029,,6701752
+r-0370,crm,9413034,Katherine,Nguyen,2005-10-02,katherine_nguyen65@alumni.example.edu,(313) 555-0189,44232,undergraduate,Fall 2024,BS Data Science,9413034,,,
+r-0371,crm,2296369,Jing,Zhang,2006-12-29,jing.zhang@post.example.org,(305) 555-0172,71164,undergraduate,Fall 2025,BA Psychology,2296369,,4153622,6065677
+r-0372,crm,8304810,Liam,Young,2006-04-06,liamy38@home.example.net,(469) 555-0122,73677,undergraduate,Fall 2024,BS Computer Science,8304810,7443567,,5780904
+r-0373,crm,6219258,Valentina,Reddy,2004-02-07,vreddy@alumni.example.edu,(971) 555-0182,41335,undergraduate,Fall 2022,BS Finance,6219258,9064003,8075570,7680958
+r-0374,crm,9679668,Seo-yeon,Lee,2000-08-14,seoyeonl31@home.example.net,(313) 555-0162,86700,graduate,Fall 2023,MBA (Full-Time),9679668,,2386477,2701295
+r-0375,crm,7785940,Leah,Xu,2003-11-04,leahxu78@alumni.example.edu,(206) 555-0113,15966,undergraduate,Fall 2022,BS Finance,7785940,,6352364,9505552
+r-0376,crm,7442287,Vikram,Gupta,2001-11-22,vikram_gupta35@mail.example.com,(215) 555-0175,23735,undergraduate,Fall 2020,BA Psychology,7442287,,7739464,1914547
+r-0377,crm,6082733,Caleb,Reid,1991-07-22,caleb_reid75@student.example.edu,(212) 555-0100,24517,graduate,Fall 2020,MBA (Full-Time),6082733,2945459,,
+r-0378,crm,8554276,Yuki,Wang,2005-01-14,wang.yuki@alumni.example.edu,(808) 555-0130,23879,undergraduate,Fall 2023,BS Computer Science,8554276,8944805,,
+r-0379,crm,7121365,Jun,Huang,2008-07-15,junhuang98@home.example.net,(773) 555-0197,71743,undergraduate,Fall 2026,BA English,7121365,4000429,,7433589
+r-0380,crm,2342330,Seo-yeon,Tran,2004-08-10,tran.seoyeon@inbox.example.com,(202) 555-0182,48736,undergraduate,Fall 2022,BS Mechanical Engineering,2342330,6655862,,
+r-0381,crm,5325779,Elizabeth,Moore,2001-12-12,elizabethmoore74@alumni.example.edu,(305) 555-0109,31842,undergraduate,Fall 2020,BS Finance,5325779,8633454,8797432,3039294
+r-0382,crm,9214484,Christopher,Davis,2000-01-13,christopherdavis62@alumni.example.edu,(786) 555-0128,10638,undergraduate,Fall 2018,BS Finance,9214484,1840094,,
+r-0383,crm,5233341,Natalie,Allen,1998-08-16,natalieallen21@home.example.net,(312) 555-0114,62019,graduate,Fall 2022,MS Data Science,5233341,5968479,,5483468
+r-0384,crm,3998561,Diego,Martinez,2001-04-28,dmartinez@inbox.example.com,(214) 555-0152,69390,undergraduate,Fall 2019,BS Finance,3998561,7997109,6446430,1597521
+r-0385,crm,2873734,Thomas,Thomas,1998-08-10,thomas_thomas54@alumni.example.edu,(215) 555-0160,97139,graduate,Fall 2026,Master of Public Policy,2873734,1614253,,3939932
+r-0386,crm,2410072,Jing,Huang,2007-09-13,jing.huang@post.example.org,(808) 555-0127,18395,undergraduate,Fall 2026,BA Psychology,2410072,3114845,,
+r-0387,crm,8232666,Ji-woo,Zhang,1999-09-07,jiwooz00@home.example.net,(804) 555-0123,49552,graduate,Fall 2024,MS Mechanical Engineering,8232666,,8684482,
+r-0388,crm,5095330,Ji-woo,Zhang,2004-10-23,jzhang@student.example.edu,(503) 555-0187,11612,undergraduate,Fall 2023,BA Psychology,5095330,,,
+r-0389,crm,9783858,Arjun,Rao,2006-06-04,arjun.rao@inbox.example.com,(978) 555-0190,09783,undergraduate,Fall 2024,BA English,9783858,,6479245,3462063
+r-0390,crm,2696557,Lan,Huang,2007-12-19,lan.huang@home.example.net,(202) 555-0108,49866,undergraduate,Fall 2026,BA Psychology,2696557,2321455,6066483,1375532
+r-0391,crm,4085839,Mei,Kim,1992-07-30,mei.kim@home.example.net,(469) 555-0158,12444,graduate,Fall 2026,MBA (Full-Time),4085839,,2330152,
+r-0392,crm,8271837,Jonathan,Martin,2007-04-04,jonathan.martin@home.example.net,(971) 555-0116,63116,undergraduate,Fall 2025,BA Psychology,8271837,,,6086875
+r-0393,crm,9624152,Jonathan,Martin,2005-10-06,jmartin@home.example.net,(713) 555-0162,78773,undergraduate,Fall 2024,BS Finance,9624152,5089486,,8934254
+r-0394,crm,4610612,Andrew,Meyer,2004-06-18,ameyer@alumni.example.edu,(720) 555-0136,60760,graduate,Fall 2026,MBA (Part-Time),4610612,,4115755,1767426
+r-0395,crm,7688583,DeShawn,Thomas,2004-03-23,deshawn.thomas@inbox.example.com,(312) 555-0156,35133,undergraduate,Fall 2022,BA Psychology,7688583,,,7831393
+r-0396,crm,4475171,Madison,Taylor,2004-08-20,taylor.madison@post.example.org,(804) 555-0163,20056,undergraduate,Fall 2022,BS Finance,4475171,7951217,,8758476
+r-0397,crm,6337828,Yuki,Lee,1997-03-12,ylee@inbox.example.com,(305) 555-0193,63782,graduate,Fall 2026,MBA (Full-Time),6337828,4771933,6446032,5829008
+r-0398,crm,8728326,Seo-yeon,Lee,1997-03-12,lee.seoyeon@post.example.org,(305) 555-0193,63782,graduate,Fall 2026,MBA (Part-Time),8728326,,,7526999
+r-0399,crm,8979292,Sanjay,Rao,2007-08-04,srao@home.example.net,(313) 555-0191,57052,undergraduate,Fall 2025,BA Psychology,8979292,,6714252,8455510
+r-0400,crm,3546422,Jing,Nguyen,1995-04-07,jing.nguyen@home.example.net,(404) 555-0193,56553,graduate,Fall 2024,MS Mechanical Engineering,3546422,9371405,3852351,
+r-0401,crm,5289809,Jayden,Jones,1997-07-18,jaydenj59@home.example.net,(212) 555-0152,84730,graduate,Fall 2025,MS Finance,5289809,2318832,,6793159
+r-0402,crm,2394052,Ananya,Krishnan,2006-03-31,akrishnan@inbox.example.com,(702) 555-0163,74307,undergraduate,Fall 2024,BS Finance,2394052,9885075,5895978,
+r-0403,crm,8574899,María,Lopez,2005-09-14,mlopez@home.example.net,(602) 555-0103,16645,undergraduate,Fall 2024,BS Mechanical Engineering,8574899,,3797337,
+r-0404,crm,8239885,Seo-yeon,Xu,2008-08-24,seoyeonxu40@inbox.example.com,(617) 555-0120,77239,undergraduate,Fall 2026,BS Computer Science,8239885,1392726,,9233534
+r-0405,crm,4937924,Seo-yeon,Xu,2004-10-09,xu.seoyeon@mail.example.com,(206) 555-0165,26404,undergraduate,Fall 2023,BS Biology,4937924,3209515,3071885,4662556
+r-0406,crm,4545112,Margaret,Robinson,2007-02-28,mrobinson@post.example.org,(303) 555-0168,77028,undergraduate,Fall 2025,BA Psychology,4545112,,,3669548
+r-0407,crm,7729618,Aaliyah,Jackson,1991-12-07,aaliyah.jackson@mail.example.com,(971) 555-0191,73236,graduate,Fall 2025,MS Mechanical Engineering,7729618,,4653282,5678825
+r-0408,crm,6358701,Neha,Singh,2002-09-14,neha.singh@student.example.edu,(929) 555-0197,45833,undergraduate,Fall 2021,BS Biology,6358701,,,
+r-0409,crm,6331381,Daniel,Kowalski,2003-08-23,kowalski.daniel@inbox.example.com,(858) 555-0196,57525,graduate,Fall 2026,MBA (Full-Time),6331381,9934008,7777424,8783184
+r-0410,crm,5803038,Andrew,Zhang,1995-05-19,azhang@mail.example.com,(469) 555-0123,88897,graduate,Fall 2026,MS Finance,5803038,,3980080,1055991
+r-0411,crm,9936647,Joseph,White,2002-11-09,joseph.white@post.example.org,(212) 555-0167,29443,undergraduate,Fall 2021,BA English,9936647,,,
+r-0412,crm,2649587,Joseph,White,2007-01-19,joseph_white65@home.example.net,(303) 555-0123,47508,undergraduate,Fall 2025,BS Data Science,2649587,8014552,,1487227
+r-0413,crm,4761327,Margaret,Okafor-Grant,2007-09-07,margaret_okaforgrant63@mail.example.com,(646) 555-0171,95652,undergraduate,Fall 2026,BS Computer Science,4761327,9445000,,7858110
+r-0414,crm,1383084,Madison,O'Brien,2000-12-08,madisono62@inbox.example.com,(206) 555-0160,90016,undergraduate,Fall 2019,BA Psychology,1383084,5193310,8917395,
+r-0415,crm,7212534,Jonathan,Davis,2002-07-30,jonathan_davis15@alumni.example.edu,(773) 555-0125,45386,graduate,Fall 2026,MBA (Part-Time),7212534,7532030,,
+r-0416,crm,3707494,DeShawn,Clark,1998-03-03,deshawn.clark@inbox.example.com,(804) 555-0162,68033,graduate,Fall 2026,MS Finance,3707494,5015044,4351841,5915420
+r-0417,crm,2087378,Leah,Johnson,2002-07-29,leahjohnson77@home.example.net,(917) 555-0186,04507,undergraduate,Fall 2020,BS Biology,2087378,,8737309,8443265
+r-0418,crm,5058134,Seo-yeon,Tran,1989-12-21,seoyeon.tran@post.example.org,(917) 555-0164,35297,graduate,Fall 2022,MS Computer Science,5058134,,,2864909
+r-0419,crm,6557607,Arjun,Singh,2002-08-16,singh.arjun@home.example.net,(818) 555-0117,41955,graduate,Fall 2024,MS Mechanical Engineering,6557607,,,2171758
+r-0420,crm,1115482,Diego,Muñoz,2007-12-17,dmunoz@alumni.example.edu,(617) 555-0163,78470,undergraduate,Fall 2026,BS Data Science,1115482,,,9720251
+r-0421,crm,8888801,José,Muñoz,2007-12-17,dmunoz@alumni.example.edu,(617) 555-0163,78470,undergraduate,Fall 2026,BS Data Science,8888801,,7997602,
+r-0422,crm,3029740,Camila,Robinson,2003-12-01,camila.robinson@alumni.example.edu,(713) 555-0104,61413,undergraduate,Fall 2022,BS Data Science,3029740,,,
+r-0423,crm,1397957,Vikram,Singh,2003-12-02,vikram_singh38@inbox.example.com,(503) 555-0143,66108,undergraduate,Fall 2022,BA Psychology,1397957,2003047,7683988,
+r-0424,crm,1669519,Jessica,Schmidt,2001-11-09,jessica_schmidt67@mail.example.com,(303) 555-0175,45151,graduate,Fall 2025,MS Finance,1669519,9582547,,3081328
+r-0425,crm,2738505,Seo-yeon,Chen,2007-05-22,seoyeon.chen@student.example.edu,(808) 555-0151,33934,undergraduate,Fall 2025,BS Finance,2738505,5404004,,2875419
+r-0426,crm,3834568,Chloé,Haddad,2002-01-22,chloehaddad25@alumni.example.edu,(818) 555-0172,96239,undergraduate,Fall 2020,BS Computer Science,3834568,6701478,5078015,
+r-0427,crm,4524641,Jing,Tanaka,2002-01-07,jingtanaka30@home.example.net,(617) 555-0187,79805,undergraduate,Fall 2020,BA English,4524641,6536912,,9247292
+r-0428,crm,5105861,Vikram,Patel,2004-03-25,vikram.patel@student.example.edu,(617) 555-0135,87334,undergraduate,Fall 2022,BS Biology,5105861,,8460359,8556058
+r-0429,crm,5327209,Xin,Hsu,2008-06-22,hsu.xin@alumni.example.edu,(602) 555-0114,75839,undergraduate,Fall 2026,BA Economics,5327209,,,
+r-0430,crm,3483430,Christopher,Walker,2007-02-14,christopher_walker27@mail.example.com,(602) 555-0154,29575,undergraduate,Fall 2025,BS Biology,3483430,1435209,7221849,5885832
+r-0431,crm,6144946,Liam,Wilson,2005-09-17,liam.wilson@home.example.net,(602) 555-0135,19994,undergraduate,Fall 2024,BA Psychology,6144946,,6112711,8379665
+r-0432,crm,5947259,Imani,Brown,2001-04-25,brown.imani@student.example.edu,(978) 555-0149,41537,graduate,Fall 2026,MS Mechanical Engineering,5947259,3156762,5904531,
+r-0433,crm,5316874,Xin,Iyer,2008-05-04,xin_iyer98@student.example.edu,(702) 555-0126,22002,undergraduate,Fall 2026,BS Finance,5316874,,4551099,3489124
+r-0434,crm,1202445,Chloé,O'Brien,1995-07-12,chloeo77@mail.example.com,(404) 555-0189,35206,graduate,Fall 2023,MS Computer Science,1202445,9532750,,
+r-0435,crm,7808943,Yuki,Chang,2002-12-11,yuki.chang@student.example.edu,(312) 555-0100,53516,undergraduate,Fall 2021,BA English,7808943,3859007,,
+r-0436,crm,9406983,Seo-yeon,Tanaka,1994-06-25,seoyeon_tanaka25@post.example.org,(617) 555-0122,91108,graduate,Fall 2023,MS Computer Science,9406983,7280761,9141073,
+r-0437,crm,9812012,Sophia,Thompson,2001-11-20,sophia_thompson21@post.example.org,(512) 555-0111,61611,undergraduate,Fall 2020,BA English,9812012,9120146,,2086368
+r-0438,crm,6743965,Isabella,Wilson,2007-01-12,isabella_wilson36@inbox.example.com,(917) 555-0115,30424,undergraduate,Fall 2025,BA English,6743965,4463308,5669360,
+r-0439,crm,3006411,Samuel,Lewis,1998-02-04,samuell74@home.example.net,(646) 555-0133,31866,graduate,Fall 2022,MS Computer Science,3006411,,8706139,1204695
+r-0440,crm,9793246,Zoë,Park,1992-01-29,zoe_park42@mail.example.com,(617) 555-0109,13489,graduate,Fall 2025,MS Computer Science,9793246,,,1550972
+r-0441,crm,7685573,Divya,Patel,2007-02-18,divyapatel71@inbox.example.com,(702) 555-0150,88984,undergraduate,Fall 2025,BA Psychology,7685573,,,5554570
+r-0442,crm,9971681,Neha,Tanaka,2004-08-10,ntanaka@home.example.net,(312) 555-0163,37832,undergraduate,Fall 2022,BA Psychology,9971681,,,1939101
+r-0443,crm,8493255,Chloé,Thomas,2007-10-12,chloe_thomas23@mail.example.com,(832) 555-0106,25763,undergraduate,Fall 2026,BS Biology,8493255,,5296176,
+r-0444,crm,4064939,Chloé,Tran,2004-06-18,tran.chloe@post.example.org,(305) 555-0144,13266,undergraduate,Fall 2022,BA English,4064939,,,8651518
+r-0445,crm,3976792,Sofía,Garcia,2001-11-03,sofiag87@post.example.org,(206) 555-0131,66289,undergraduate,Fall 2020,BA Economics,3976792,5458768,,4187908
+r-0446,crm,2068187,Margaret,Miller,2006-12-30,margaret_miller83@post.example.org,(857) 555-0180,36301,undergraduate,Fall 2025,BS Computer Science,2068187,,6079484,4818263
+r-0447,crm,5092644,Ji-woo,Lewis,2003-06-10,jiwoo_lewis22@home.example.net,(978) 555-0177,50990,undergraduate,Fall 2021,BA Economics,5092644,,,1857027
+r-0448,crm,6349555,Stephen,Thomas,2006-01-23,stephen_thomas25@post.example.org,(312) 555-0145,88232,undergraduate,Fall 2024,BA Economics,6349555,,9024526,2398988
+r-0449,crm,8986555,Mateo,Singh,2006-01-26,mateos82@home.example.net,(214) 555-0105,68285,undergraduate,Fall 2024,BA Psychology,8986555,4606999,,1161102
+r-0450,crm,8210103,Diego,Lopez,2004-08-09,lopez.diego@inbox.example.com,(702) 555-0119,17750,undergraduate,Fall 2022,BS Mechanical Engineering,8210103,,8426297,
+r-0451,crm,4268180,Mateo,Kim,2002-12-18,mateo.kim@inbox.example.com,(213) 555-0114,98061,undergraduate,Fall 2021,BS Finance,4268180,,,
+r-0452,crm,1008306,Natalie,Okafor,2004-08-26,natalie.okafor@student.example.edu,(503) 555-0123,11253,undergraduate,Fall 2022,BS Mechanical Engineering,1008306,7831160,,3961713
+r-0453,crm,6513654,Jasmine,Smith-Richards,2003-09-11,jasmine.smithrichards@post.example.org,(773) 555-0188,89317,undergraduate,Fall 2022,BS Data Science,6513654,9626848,6027079,9928667
+r-0454,crm,5177895,Hao,Lee,2002-09-07,hao.lee@home.example.net,(971) 555-0124,12285,undergraduate,Fall 2021,BS Mechanical Engineering,5177895,9439984,8382709,4056477
+r-0455,crm,9180242,Michael,White,2007-02-13,michael_white55@student.example.edu,(202) 555-0142,02033,undergraduate,Fall 2025,BA Economics,9180242,9548795,3736881,8248007
+r-0456,crm,6111027,Lucía,Rao,2007-09-20,lrao@alumni.example.edu,(202) 555-0167,03493,undergraduate,Fall 2026,BS Data Science,6111027,8435634,4064453,2823879
+r-0457,crm,4889005,Chloé,Allen,2006-06-11,chloeallen56@post.example.org,(646) 555-0192,26193,undergraduate,Fall 2024,BS Finance,4889005,9418465,9898627,6034195
+r-0458,crm,4528113,Neha,Park,1993-10-02,neha.park@inbox.example.com,(773) 555-0160,22238,graduate,Fall 2026,MS Computer Science,4528113,,3623750,7647803
+r-0459,crm,3881944,Robert,Smith-Richards,2000-08-16,roberts45@mail.example.com,(702) 555-0130,28451,undergraduate,Fall 2018,BS Computer Science,3881944,,,9664866
+r-0460,crm,8948628,Christopher,Wilson,2004-01-21,christopherw77@inbox.example.com,(720) 555-0198,07118,undergraduate,Fall 2022,BS Mechanical Engineering,8948628,,,
+r-0461,crm,5519499,Arjun,Shah,1997-06-08,shah.arjun@student.example.edu,(305) 555-0126,48401,graduate,Fall 2020,MBA (Part-Time),5519499,5409982,6093866,6137726
+r-0462,crm,6598928,Min,Liu,1997-01-20,minliu43@home.example.net,(808) 555-0198,01864,graduate,Fall 2022,MBA (Part-Time),6598928,,,6167665
+r-0463,crm,8135314,Min,Liu,2008-01-30,mliu@home.example.net,(512) 555-0117,57207,undergraduate,Fall 2026,BS Data Science,8135314,,,7779356
+r-0464,crm,1927904,Neha,Okafor-Grant,1994-02-08,okaforgrant.neha@mail.example.com,(404) 555-0155,09057,graduate,Fall 2021,MS Data Science,1927904,,3347640,
+r-0465,crm,5600435,Neha,Okafor-Grant,1991-09-09,okaforgrant.neha@post.example.org,(978) 555-0138,95576,graduate,Fall 2024,MS Mechanical Engineering,5600435,4392572,5293781,7265873
+r-0466,crm,1397267,Andrés,Muñoz,2007-10-18,amunoz@post.example.org,(720) 555-0183,54020,undergraduate,Fall 2026,BA English,1397267,7415713,4346251,
+r-0467,crm,9437990,Hiroshi,Chen,2002-01-28,hchen@mail.example.com,(929) 555-0143,84321,undergraduate,Fall 2020,BS Biology,9437990,5596336,5079175,9047740
+r-0468,crm,8883139,Elizabeth,Harris,2006-08-08,harris.elizabeth@home.example.net,(305) 555-0157,40055,undergraduate,Fall 2024,BS Computer Science,8883139,,,
+r-0469,crm,7544171,Alejandro,Hernandez,2004-11-12,alejandrohernandez41@mail.example.com,(786) 555-0166,97668,undergraduate,Fall 2023,BA English,7544171,,,5700013
+r-0470,crm,7291774,DeShawn,O'Brien,2003-06-27,obrien.deshawn@post.example.org,(858) 555-0127,59480,undergraduate,Fall 2021,BA Economics,7291774,1941446,,7198322
+r-0471,crm,8350507,Ji-woo,Tanaka,1996-02-01,tanaka.jiwoo@home.example.net,(919) 555-0116,64540,graduate,Fall 2025,MS Mechanical Engineering,8350507,,3252923,
+r-0472,crm,2241325,Zoë,Ibáñez,2002-02-22,zoeibanez37@alumni.example.edu,(808) 555-0114,16843,undergraduate,Fall 2020,BA Psychology,2241325,7942032,,
+r-0473,crm,6013965,Jonathan,Patel,1997-05-14,jonathan.patel@mail.example.com,(415) 555-0194,65068,graduate,Fall 2023,MBA (Full-Time),6013965,,,6500277
+r-0474,crm,5374141,Camila,Gonzalez,1990-10-26,camilag19@home.example.net,(312) 555-0164,84423,graduate,Fall 2024,MS Data Science,5374141,,,
+r-0475,crm,3356654,Seo-yeon,Park,2005-11-29,seoyeon.park@student.example.edu,(215) 555-0185,59078,undergraduate,Fall 2024,BS Mechanical Engineering,3356654,,6267395,
+r-0476,crm,7060427,Hiroshi,Hsu,2006-11-10,hiroshih15@home.example.net,(202) 555-0172,69388,undergraduate,Fall 2025,BA English,7060427,,4603961,8857213
+r-0477,crm,4819874,Samuel,Okafor,2000-03-23,samuel_okafor55@mail.example.com,(804) 555-0175,06897,undergraduate,Fall 2018,BS Finance,4819874,6587015,5345732,1388196
+r-0478,crm,3353339,Benjamin,Lewis,2005-07-18,benjamin.lewis@mail.example.com,(313) 555-0139,54383,undergraduate,Fall 2023,BS Biology,3353339,7891727,9159725,
+r-0479,crm,9865037,Jonathan,Walker,2008-07-02,jonathan_walker96@home.example.net,(202) 555-0125,32408,undergraduate,Fall 2026,BA English,9865037,9594324,8335114,
+r-0480,crm,9459266,Noah,Washington,2007-08-23,noahwashington97@inbox.example.com,(619) 555-0170,77831,undergraduate,Fall 2025,BA Economics,9459266,,9254549,6599438
+r-0481,crm,2125910,Leah,Thomas,2001-04-15,leahthomas79@home.example.net,(978) 555-0157,06478,undergraduate,Fall 2019,BS Computer Science,2125910,,,
+r-0482,crm,2884667,Xin,Wang,2007-08-09,xin.wang@post.example.org,(404) 555-0194,71005,undergraduate,Fall 2025,BA Economics,2884667,9615106,,8859233
+r-0483,crm,4202560,Vikram,Singh,1994-04-21,singh.vikram@post.example.org,(832) 555-0134,33235,graduate,Fall 2026,MS Mechanical Engineering,4202560,,,5645022
+r-0484,crm,8813403,Rohan,Patel,2003-09-24,rohanp83@home.example.net,(415) 555-0152,73849,undergraduate,Fall 2022,BS Finance,8813403,3553581,,6701061
+r-0485,crm,8617645,Sophia,Allen,2001-09-18,sophiaa28@inbox.example.com,(212) 555-0115,61647,undergraduate,Fall 2020,BA Psychology,8617645,8254420,,5929377
+r-0486,crm,1106601,Alexander,Robinson,1993-02-28,alexanderrobinson77@student.example.edu,(215) 555-0135,65598,graduate,Fall 2022,MS Mechanical Engineering,1106601,,1143242,8166381
+r-0487,crm,3524885,María,García López,2004-05-25,garcialopez.maria@student.example.edu,(415) 555-0108,78092,undergraduate,Fall 2022,BS Biology,3524885,4739473,,
+r-0488,crm,9931590,Mei,Zhang,1994-10-22,mzhang@student.example.edu,(978) 555-0158,01257,graduate,Fall 2025,MS Data Science,9931590,4361005,,6949960
+r-0489,crm,3560283,Aditya,Rao,2008-05-10,aditya.rao@inbox.example.com,(832) 555-0140,01677,undergraduate,Fall 2026,BS Data Science,3560283,3487789,4046519,9949336
+r-0490,crm,1661904,María,Hernandez,2004-10-16,mariahernandez31@post.example.org,(858) 555-0155,04149,undergraduate,Fall 2023,BA Psychology,1661904,,,
+r-0491,crm,6493884,Hiroshi,Hsu,1991-07-15,hiroshih40@mail.example.com,(832) 555-0174,17362,graduate,Fall 2025,MBA (Full-Time),6493884,,,
+r-0492,crm,4383988,Hiroshi,Hsu,2003-08-06,hiroshi.hsu@inbox.example.com,(804) 555-0112,81912,undergraduate,Fall 2021,BS Data Science,4383988,8118298,,4644612
+r-0493,crm,6961695,Natalie,Davis,2002-11-12,natalied76@mail.example.com,(857) 555-0166,44018,undergraduate,Fall 2021,BA English,6961695,8375951,7293367,4499464
+r-0494,crm,7382330,Joaquín,Hernández Ruiz,2004-06-23,jhernandezruiz@alumni.example.edu,(215) 555-0107,17736,undergraduate,Fall 2022,BS Mechanical Engineering,7382330,8357595,4449936,
+r-0495,crm,3091268,Min,Liu,2007-12-11,minl25@home.example.net,(313) 555-0107,32115,undergraduate,Fall 2026,BS Computer Science,3091268,3937636,,9665368
+r-0496,crm,3041850,Imani,Haddad,2004-11-09,imani.haddad@post.example.org,(718) 555-0178,40274,undergraduate,Fall 2023,BS Data Science,3041850,4517141,9205877,
+r-0497,crm,7012792,Gabriela,García López,2004-06-21,ggarcialopez@mail.example.com,(786) 555-0126,53470,undergraduate,Fall 2022,BS Biology,7012792,,4204131,2523219
+r-0498,crm,9504541,Caleb,Meyer,2004-06-03,calebmeyer22@student.example.edu,(646) 555-0122,29698,undergraduate,Fall 2022,BS Mechanical Engineering,9504541,5282963,,
+r-0499,crm,1270875,Priya,Gupta,2008-07-07,priyagupta47@inbox.example.com,(718) 555-0126,40987,undergraduate,Fall 2026,BS Finance,1270875,8046664,2678829,6200630
+r-0500,crm,2095646,Vikram,Shah,2008-06-27,vikram_shah40@student.example.edu,(469) 555-0124,70804,undergraduate,Fall 2026,BS Data Science,2095646,6044815,2416860,
+r-0501,crm,7537849,Hannah,Johnson-Lee,2004-04-28,hannahj60@inbox.example.com,(619) 555-0116,67620,undergraduate,Fall 2022,BS Finance,7537849,,5608971,
+r-0502,crm,6423586,Stephen,Meyer,2006-03-21,meyer.stephen@post.example.org,(858) 555-0191,65854,undergraduate,Fall 2024,BS Finance,6423586,5177495,1155591,3613190
+r-0503,crm,3352507,Neha,Krishnan,2006-02-20,neha_krishnan10@inbox.example.com,(404) 555-0147,34362,undergraduate,Fall 2024,BA Economics,3352507,,,4520289
+r-0504,crm,5917143,Aaliyah,Kowalski,2006-02-25,akowalski@mail.example.com,(917) 555-0140,36786,undergraduate,Fall 2024,BS Data Science,5917143,7960470,,3929930
+r-0505,crm,9700658,Aaliyah,Miller,2003-07-03,amiller@inbox.example.com,(206) 555-0146,06018,graduate,Fall 2026,MS Computer Science,9700658,,,
+r-0506,crm,4046988,Seo-yeon,Wang,1991-11-28,seoyeonw96@home.example.net,(702) 555-0136,46434,graduate,Fall 2026,Master of Public Policy,4046988,2835286,,4423842
+r-0507,crm,6134915,Lan,Wang,1991-11-28,seoyeonw96@home.example.net,(702) 555-0136,46434,graduate,Fall 2026,Master of Public Policy,6134915,7260990,,6386706
+r-0508,crm,1477784,Xin,Tanaka,2005-11-20,xint63@post.example.org,(213) 555-0147,19213,undergraduate,Fall 2024,BS Biology,1477784,,8893719,3421636
+r-0509,crm,7839304,Malik,Johnson-Lee,2006-11-15,johnsonlee.malik@alumni.example.edu,(215) 555-0117,21145,undergraduate,Fall 2025,BA Psychology,7839304,7325627,,
+r-0510,crm,3847768,Olivia,Reddy,2005-01-13,oliviar04@student.example.edu,(702) 555-0111,23469,undergraduate,Fall 2023,BA Economics,3847768,1250625,4736280,2112761
+r-0511,crm,2885936,Robert,Reddy,2005-01-13,rreddy@post.example.org,(702) 555-0111,23469,undergraduate,Fall 2023,BS Computer Science,2885936,,7963833,
+r-0512,crm,8388951,Christopher,Rao,1999-06-27,rao.christopher@student.example.edu,(503) 555-0139,57650,graduate,Fall 2024,Master of Public Policy,8388951,1012106,8876684,
+r-0513,crm,5309422,Robert,Haddad,2002-06-20,robert_haddad72@alumni.example.edu,(832) 555-0108,53329,undergraduate,Fall 2020,BA English,5309422,7133460,,
+r-0514,crm,2617294,Alexander,Haddad,2002-06-20,alexanderh23@home.example.net,(832) 555-0108,53329,undergraduate,Fall 2020,BS Data Science,2617294,4293151,9635804,3392356
+r-0515,crm,4784131,Ananya,Gupta,2007-04-05,ananya.gupta@home.example.net,(206) 555-0189,96229,undergraduate,Fall 2025,BA English,4784131,,,
+r-0516,crm,5736204,Ananya,Gupta,2007-01-08,ananyagupta43@home.example.net,(213) 555-0109,84738,undergraduate,Fall 2025,BS Finance,5736204,,4795398,6051756
+r-0517,crm,6513425,Matthew,Anderson,2007-12-28,manderson@student.example.edu,(857) 555-0108,11820,undergraduate,Fall 2026,BA English,6513425,,9722758,5474917
+r-0518,crm,3209678,Benjamin,Wilson,2006-07-24,benjaminwilson04@student.example.edu,(832) 555-0145,24323,undergraduate,Fall 2024,BA English,3209678,7287608,,1574205
+r-0519,crm,7459731,Stephen,Wilson,2006-07-24,stephenwilson98@mail.example.com,(832) 555-0145,24323,undergraduate,Fall 2024,BS Computer Science,7459731,,,
+r-0520,crm,1240278,Alexander,Smith,2002-03-20,smith.alexander@student.example.edu,(206) 555-0128,13662,undergraduate,Fall 2020,BS Biology,1240278,1572338,,7656588
+r-0521,crm,6411195,Samuel,Schmidt,1997-07-09,samuel_schmidt40@home.example.net,(720) 555-0141,23757,graduate,Fall 2022,MBA (Full-Time),6411195,9066089,6769714,7805792
+r-0522,crm,8585048,Imani,Meyer,2008-02-04,imanimeyer91@mail.example.com,(702) 555-0198,79495,undergraduate,Fall 2026,BS Finance,8585048,,5409130,2976676
+r-0523,crm,5685963,Imani,Meyer,2006-09-14,meyer.imani@alumni.example.edu,(858) 555-0108,44923,undergraduate,Fall 2025,BS Computer Science,5685963,,,4125920
+r-0524,crm,5282961,Sofía,Hernández Ruiz,1992-06-30,sofia_hernandezruiz17@mail.example.com,(818) 555-0196,32923,graduate,Fall 2023,MS Computer Science,5282961,9176462,,2619058
+r-0525,crm,6744099,Samuel,White,1996-03-17,swhite@mail.example.com,(312) 555-0135,42621,graduate,Fall 2025,MS Mechanical Engineering,6744099,,7130767,1426375
+r-0526,crm,3117757,Rebecca,Martin,2007-09-27,rebeccamartin48@alumni.example.edu,(602) 555-0187,92263,undergraduate,Fall 2026,BA English,3117757,8674459,,5961248
+r-0527,crm,3118949,Aaliyah,Martin,2007-09-27,rebeccamartin48@alumni.example.edu,(602) 555-0187,92263,undergraduate,Fall 2026,BA English,3118949,,8317619,2391959
+r-0528,crm,9467858,Abigail,White,2006-10-11,abigail_white48@post.example.org,(469) 555-0134,64069,undergraduate,Fall 2025,BA Economics,9467858,9571557,4722144,
+r-0529,crm,4333248,Min,Tran,2006-07-21,min_tran22@alumni.example.edu,(702) 555-0176,71412,undergraduate,Fall 2024,BS Biology,4333248,,3546298,9901345
+r-0530,crm,9808797,Aiden,Young,2006-06-14,aideny50@home.example.net,(469) 555-0100,02683,undergraduate,Fall 2024,BA Psychology,9808797,9944877,4865865,
+r-0531,crm,9906521,Camila,Wilson,2007-05-25,camilaw81@alumni.example.edu,(818) 555-0132,99511,undergraduate,Fall 2025,BA Psychology,9906521,3663379,3778902,
+r-0532,crm,4795970,Camila,Wilson,2008-02-29,camilawilson77@post.example.org,(213) 555-0189,88252,undergraduate,Fall 2026,BS Biology,4795970,,,8113803
+r-0533,crm,4392288,Aiden,Taylor,2007-10-08,ataylor@inbox.example.com,(214) 555-0166,25750,undergraduate,Fall 2026,BS Data Science,4392288,7725530,9753488,
+r-0534,crm,8995112,Divya,Krishnan,2003-07-08,dkrishnan@inbox.example.com,(720) 555-0118,36262,graduate,Fall 2026,MS Mechanical Engineering,8995112,3283712,,2256118
+r-0535,crm,5216604,Rohan,Krishnan,2003-07-08,krishnan.rohan@inbox.example.com,(720) 555-0118,36262,graduate,Fall 2026,MS Mechanical Engineering,5216604,,,2120966
+r-0536,crm,1993584,Min,Li,1994-01-19,mli@post.example.org,(303) 555-0181,22775,graduate,Fall 2022,MBA (Full-Time),1993584,,9068702,
+r-0537,crm,5067855,Min,Li,2005-08-29,mli@home.example.net,(215) 555-0112,28666,undergraduate,Fall 2023,BS Computer Science,5067855,3675009,,4244232
+r-0538,crm,5170367,Neha,Krishnan,2007-03-10,nkrishnan@home.example.net,(713) 555-0130,48345,undergraduate,Fall 2025,BS Data Science,5170367,,5634166,7735054
+r-0539,crm,3071506,Vikram,Krishnan,2007-03-10,vikram.krishnan@alumni.example.edu,(713) 555-0130,48345,undergraduate,Fall 2025,BS Finance,3071506,,,
+r-0540,crm,4453272,Wei,Chang,1994-01-17,wei_chang10@student.example.edu,(512) 555-0177,64510,graduate,Fall 2026,MS Data Science,4453272,5621624,,2967833
+r-0541,crm,9734558,Neha,Shah,1997-09-02,neha_shah04@student.example.edu,(313) 555-0166,75960,graduate,Fall 2023,Master of Public Policy,9734558,2721547,,4895353
+r-0542,crm,8352983,Malik,Haddad,2006-07-04,malikh96@inbox.example.com,(858) 555-0184,71867,undergraduate,Fall 2024,BA English,8352983,3094878,,
+r-0543,crm,3578265,Priya,Singh,2001-04-23,priyas11@student.example.edu,(305) 555-0185,18794,graduate,Fall 2026,MS Computer Science,3578265,6727358,,
+r-0544,crm,1687389,Ethan,Jones,2000-05-28,ethan.jones@post.example.org,(978) 555-0155,31588,undergraduate,Fall 2018,BA English,1687389,5285779,8827002,3826222
+r-0545,crm,9175606,Isabella,Park,2002-08-01,park.isabella@student.example.edu,(786) 555-0154,42897,undergraduate,Fall 2020,BA Psychology,9175606,,2728894,7082569
+r-0546,crm,5048217,Natalie,Lewis,1995-06-18,nlewis@student.example.edu,(646) 555-0118,98919,graduate,Fall 2024,MS Mechanical Engineering,5048217,,,
+r-0547,crm,8255765,Lucía,Hernández Ruiz,2007-05-14,luciahernandezruiz42@mail.example.com,(917) 555-0137,93294,undergraduate,Fall 2025,BS Data Science,8255765,2764796,,5628257
+r-0548,crm,5222335,Elizabeth,Moore,1999-09-30,emoore@post.example.org,(404) 555-0102,72820,graduate,Fall 2026,MS Data Science,5222335,,5215259,
+r-0549,crm,2394075,Jayden,Lewis,1992-02-13,jayden_lewis90@alumni.example.edu,(303) 555-0116,43392,graduate,Fall 2022,Master of Public Policy,2394075,9146156,9304320,8277403
+r-0550,crm,5458615,Valentina,Lopez,1988-05-24,valentina_lopez86@alumni.example.edu,(212) 555-0146,96153,graduate,Fall 2022,Master of Public Policy,5458615,9184965,,
+r-0551,crm,7305252,Joseph,Davis,2006-08-06,josephd80@alumni.example.edu,(305) 555-0165,86210,undergraduate,Fall 2024,BA Psychology,7305252,,,
+r-0552,crm,1706341,Andrew,Davis,2006-08-06,andrewd35@home.example.net,(305) 555-0165,86210,undergraduate,Fall 2024,BA Economics,1706341,,,
+r-0553,crm,2653843,Alexander,Garcia,2007-12-31,alexanderg61@alumni.example.edu,(619) 555-0188,98696,undergraduate,Fall 2026,BA Economics,2653843,,5003283,8077121
+r-0554,crm,7605946,Margaret,Peña,1989-12-01,margaret.pena@alumni.example.edu,(929) 555-0162,09380,graduate,Fall 2020,MS Computer Science,7605946,,8386086,
+r-0555,crm,9770547,Imani,Moore,2002-11-21,moore.imani@inbox.example.com,(305) 555-0105,17885,graduate,Fall 2025,MS Computer Science,9770547,7688954,,
+r-0556,crm,8244357,Jing,Chen,2000-09-11,jing_chen84@alumni.example.edu,(212) 555-0131,40401,undergraduate,Fall 2019,BS Computer Science,8244357,,4032275,6519070
+r-0557,crm,2657659,Kavya,Reddy,2003-05-03,kavyareddy17@inbox.example.com,(215) 555-0124,19569,graduate,Fall 2025,MS Finance,2657659,7914627,,
+r-0558,crm,5253262,Hannah,Harris,2001-10-12,harris.hannah@student.example.edu,(804) 555-0158,11913,undergraduate,Fall 2020,BS Mechanical Engineering,5253262,6772196,5172511,1801936
+r-0559,crm,6444414,Isabella,Taylor-Brooks,2006-06-15,isabella.taylorbrooks@alumni.example.edu,(713) 555-0155,50669,undergraduate,Fall 2024,BS Computer Science,6444414,5415321,,6400269
+r-0560,crm,7733046,Rebecca,Meyer,2002-05-09,rebeccam67@mail.example.com,(303) 555-0148,30128,graduate,Fall 2026,MS Data Science,7733046,,,9385863
+r-0561,crm,2490982,Valentina,Chen,2007-08-08,valentina.chen@home.example.net,(720) 555-0194,89843,undergraduate,Fall 2025,BS Data Science,2490982,4818006,6131062,2517205
+r-0562,crm,7812644,Andrés,Hernández Ruiz,2007-10-10,ahernandezruiz@student.example.edu,(602) 555-0186,80784,undergraduate,Fall 2026,BS Data Science,7812644,9341509,,
+r-0563,crm,4391499,Abigail,Thompson,2008-03-29,abigailthompson93@mail.example.com,(713) 555-0111,84189,undergraduate,Fall 2026,BA Economics,4391499,9144342,8344546,
+r-0564,crm,3671224,Abigail,Thompson,1994-06-24,abigail_thompson89@student.example.edu,(858) 555-0163,68504,graduate,Fall 2024,MS Mechanical Engineering,3671224,,2870334,6209788
+r-0565,crm,9491272,Robert,Smith,1992-03-09,smith.robert@alumni.example.edu,(602) 555-0194,87662,graduate,Fall 2025,Master of Public Policy,9491272,,,
+r-0566,crm,3984802,Jayden,Moore,2007-12-13,jmoore@home.example.net,(720) 555-0106,56408,undergraduate,Fall 2026,BS Finance,3984802,2273983,2519046,
+r-0567,crm,7788683,María,Muñoz,2001-03-17,mmunoz@home.example.net,(804) 555-0127,40954,undergraduate,Fall 2019,BS Computer Science,7788683,,6707004,7656473
+r-0568,crm,3231911,Victoria,Moore,2002-01-24,victoriamoore15@home.example.net,(917) 555-0125,12108,undergraduate,Fall 2020,BS Biology,3231911,,5931029,
+r-0569,crm,2379281,Isabella,Kowalski,1999-07-08,isabella.kowalski@inbox.example.com,(832) 555-0184,58588,graduate,Fall 2025,MBA (Part-Time),2379281,4771935,1684054,3600666
+r-0570,crm,5593405,Hao,Chang,2006-03-16,hao_chang34@home.example.net,(215) 555-0120,88321,undergraduate,Fall 2024,BA English,5593405,4765958,,
+r-0571,crm,5116319,Andrés,Ramírez Castillo,1991-02-14,andresr98@post.example.org,(303) 555-0102,17532,graduate,Fall 2024,MBA (Part-Time),5116319,,4623343,5979362
+r-0572,crm,5088275,Joaquín,García López,1998-04-10,joaquingarcialopez19@alumni.example.edu,(917) 555-0110,57224,graduate,Fall 2024,MBA (Part-Time),5088275,,,8364357
+r-0573,crm,7954589,Mei,Huang,1994-09-05,meih75@alumni.example.edu,(303) 555-0189,96743,graduate,Fall 2024,MS Computer Science,7954589,,,4121535
+r-0574,crm,9700184,Daniel,Clark,1998-08-23,danielc89@home.example.net,(469) 555-0111,07679,graduate,Fall 2026,MS Data Science,9700184,,,
+r-0575,crm,7494523,Abigail,Taylor-Brooks,2004-08-06,abigail.taylorbrooks@student.example.edu,(619) 555-0146,37774,undergraduate,Fall 2022,BA Psychology,7494523,,,
+r-0576,crm,5421758,Jennifer,Davis,2004-12-24,davis.jennifer@mail.example.com,(773) 555-0142,40893,undergraduate,Fall 2023,BA Economics,5421758,7115538,,
+r-0577,crm,6371304,Isabella,Okafor-Grant,1999-10-02,okaforgrant.isabella@mail.example.com,(503) 555-0174,51339,undergraduate,Fall 2018,BA Economics,6371304,2292524,,5142216
+r-0578,crm,3160312,Madison,Jones,1999-01-02,jones.madison@mail.example.com,(469) 555-0168,95473,graduate,Fall 2025,MBA (Part-Time),3160312,9513662,,2758380
+r-0579,crm,4822259,Sanjay,Singh,2007-01-21,sanjaysingh76@inbox.example.com,(206) 555-0161,55920,undergraduate,Fall 2025,BS Computer Science,4822259,,,
+r-0580,crm,4757489,Jasmine,Schmidt,2006-12-13,schmidt.jasmine@alumni.example.edu,(206) 555-0121,58377,undergraduate,Fall 2025,BS Data Science,4757489,1892572,8346255,8317957
+r-0581,crm,2084777,Samuel,Smith,1996-12-18,smith.samuel@inbox.example.com,(929) 555-0133,40769,graduate,Fall 2026,Master of Public Policy,2084777,,8524049,1965457
+r-0582,crm,6831812,Liam,Williams,2008-04-12,liamw00@inbox.example.com,(312) 555-0134,07753,undergraduate,Fall 2026,BA English,6831812,3481016,6946051,5632027
+r-0583,crm,5228060,Alexander,Harris,1993-04-04,aharris@mail.example.com,(713) 555-0107,83046,graduate,Fall 2024,Master of Public Policy,5228060,,,
+r-0584,crm,9234422,Sanjay,Shah,1993-04-23,sanjays74@post.example.org,(978) 555-0126,58959,graduate,Fall 2025,MBA (Part-Time),9234422,3237355,,8585176
+r-0585,crm,6198005,Min,Tanaka,2002-08-22,mint62@inbox.example.com,(917) 555-0123,61214,undergraduate,Fall 2020,BS Biology,6198005,6111364,9522069,
+r-0586,crm,3419829,Vikram,Reddy,2003-04-29,vikram.reddy@student.example.edu,(857) 555-0182,53758,undergraduate,Fall 2021,BA Economics,3419829,,,1113671
+r-0587,crm,1888704,Matthew,Williams,2008-04-17,mwilliams@mail.example.com,(313) 555-0180,79596,undergraduate,Fall 2026,BS Computer Science,1888704,,3007953,
+r-0588,crm,2191407,Matthew,Williams,2006-04-30,matthew.williams@student.example.edu,(202) 555-0169,91708,undergraduate,Fall 2024,BS Mechanical Engineering,2191407,,,
+r-0589,crm,4265164,Jennifer,Gupta,2005-05-08,jennifer_gupta28@student.example.edu,(818) 555-0149,20317,undergraduate,Fall 2023,BA Psychology,4265164,4008839,,9304303
+r-0590,crm,3004878,Neha,Shah,2000-12-04,shah.neha@mail.example.com,(720) 555-0109,81701,undergraduate,Fall 2019,BA Psychology,3004878,2579766,,7500351
+r-0591,crm,7837960,Abigail,Robinson,2005-07-10,abigailrobinson91@post.example.org,(619) 555-0163,87735,undergraduate,Fall 2023,BA Psychology,7837960,8959238,6759540,6220992
+r-0592,crm,6958544,Madison,Washington,1994-04-12,mwashington@inbox.example.com,(313) 555-0111,43344,graduate,Fall 2022,MBA (Part-Time),6958544,8220257,,4096510
+r-0593,crm,5370558,Emily,Young,2008-04-29,young.emily@alumni.example.edu,(786) 555-0153,73003,undergraduate,Fall 2026,BS Finance,5370558,4802391,2368490,2577526
+r-0594,crm,9789034,Mateo,Ramírez Castillo,1993-07-19,mateoramirezcastillo46@mail.example.com,(602) 555-0146,01376,graduate,Fall 2026,MBA (Part-Time),9789034,2021747,,7260367
+r-0595,crm,2602061,Victoria,Anderson,2003-11-24,victoriaa15@mail.example.com,(808) 555-0131,28622,undergraduate,Fall 2022,BA English,2602061,9877176,6483795,1463949
+r-0596,crm,7288704,Abigail,Davis,1990-06-13,davis.abigail@mail.example.com,(213) 555-0118,48874,graduate,Fall 2021,MBA (Part-Time),7288704,,,9358431
+r-0597,crm,4049874,Nicholas,Anderson,1999-01-04,nicholas.anderson@student.example.edu,(808) 555-0192,45216,graduate,Fall 2025,MS Data Science,4049874,6792299,3594951,3968364
+r-0598,crm,8393678,Priya,Gupta,2002-01-28,priyagupta64@alumni.example.edu,(857) 555-0170,94246,undergraduate,Fall 2020,BS Mechanical Engineering,8393678,,,3497284
+r-0599,crm,8467647,Sanjay,Gupta,2002-05-12,sanjay_gupta82@post.example.org,(206) 555-0188,62399,graduate,Fall 2024,MS Data Science,8467647,1650524,,
+r-0600,crm,3018015,Seo-yeon,Wong,2002-10-28,seoyeonwong69@inbox.example.com,(718) 555-0103,32396,undergraduate,Fall 2021,BS Mechanical Engineering,3018015,,5889399,4026890

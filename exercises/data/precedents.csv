@@ -1,0 +1,35 @@
+precedent_id,verdict,reviewer,note,incoming_id,incoming_first_name,incoming_last_name,incoming_program,candidate_id,candidate_first_name,candidate_last_name,candidate_program
+p-00001,same,oracle,,b2-0025,Rebecca,Muñoz,UG-ENG-BA,r-0280,Rebecca,Muñoz,BA English
+p-00002,same,oracle,,b2-0041,Elizabeth,Harris,UG-CS-BS,r-0468,Elizabeth,Harris,BS Computer Science
+p-00003,different,oracle,,b2-0103,Min,Li,UG-ECON-BA,r-0463,Min,Liu,BS Data Science
+p-00004,different,oracle,,b2-0111,Rebecca,Harris,BS Biology,r-0315,Rebecca,Schmidt,BS Finance
+p-00005,same,oracle,,b2-0130,Sofia,Garcia,GR-ME-MS,r-0218,Sofía,Garcia,MS Mechanical Engineering
+p-00006,same,oracle,,b2-0140,Seo-yeon,Tanaka,BS Data Sci,r-0160,Seo-yeon,Tanaka,BS Data Science
+p-00007,same,oracle,,b2-0167,Leah,Johnson,BS Biology,r-0417,Leah,Johnson,BS Biology
+p-00008,same,oracle,,b2-0203,Abigail,Reddy,MBA (Full-Time),r-0208,Abigail,Reddy,MBA (Full-Time)
+p-00009,same,oracle,,b2-0209,María,Martínez-Vega,Bachelor of Science in Mechanical Engineering,r-0093,María,Martínez-Vega,BS Mechanical Engineering
+p-00010,same,oracle,,b2-0218,Leah,Miller,GR-FIN-MS,r-0076,Leah,Miller,MS Finance
+p-00011,same,oracle,,b2-0219,Jose,Hernandez,M.S. Computer Science,r-0034,José,Hernandez,MS Computer Science
+p-00012,same,oracle,,b2-0225,Joaquin,Lopez,UG-PSY-BA,r-0085,Joaquín,Lopez,BA Psychology
+p-00013,same,oracle,,b2-0237,Ji-woo,Lewis,BA Econ,r-0447,Ji-woo,Lewis,BA Economics
+p-00014,same,oracle,,b2-0241,Alexander,Haddad,BS DS,r-0514,Alexander,Haddad,BS Data Science
+p-00015,same,oracle,,b2-0249,Yuki,Wang,BS CS,r-0378,Yuki,Wang,BS Computer Science
+p-00016,same,oracle,,b2-0270,Jun,Tanaka,UG-ECON-BA,r-0342,Jun,Tanaka,BA Economics
+p-00017,same,oracle,,b2-0315,Ji-woo,Liu,BS Data Science,r-0086,Ji-woo,Liu,BS Data Science
+p-00018,same,oracle,,b2-0337,Noah,Taylor,M.P.P.,r-0332,Noah,Taylor,Master of Public Policy
+p-00019,same,oracle,,b2-0392,Seo-yeon,Lee,MBA (Full-Time),r-0374,Seo-yeon,Lee,MBA (Full-Time)
+p-00020,same,oracle,,b2-0399,Wang,Wei,UG-PSY-BA,r-0084,Wei,Wang,BA Psychology
+p-00021,same,oracle,,b2-0418,Leah,Miller,GR-DS-MS,r-0077,Leah,Miller,MS Data Science
+p-00022,same,oracle,,b2-0449,Neha,Okafor-Grant,GR-DS-MS,r-0464,Neha,Okafor-Grant,MS Data Science
+p-00023,same,oracle,,b2-0457,Zoë,Johnson-Lee,UG-FIN-BS,r-0122,Zoë,Johnson-Lee,BS Finance
+p-00024,different,oracle,,b2-0457,Zoë,Johnson-Lee,UG-FIN-BS,r-0121,Zoë,Johnson-Lee,BA English
+p-00025,same,oracle,,b2-0470,Diego,Allen,MS CS,r-0017,Diego,Lopez,MS Computer Science
+p-00026,same,oracle,,b2-0475,Leah,Li,BS Biology,r-0197,Leah,Lee,BS Biology
+p-00027,same,oracle,,b2-0495,Daniel,Okafor-Grant,GR-MBA-PT,r-0088,Daniel,Okafor-Grant,MBA (Part-Time)
+p-00028,same,oracle,,b2-0496,Camila,Wilson,UG-PSY-BA,r-0531,Camila,Wilson,BA Psychology
+p-00029,same,oracle,,b2-0506,Jayden,Williams,BS Mech Eng,r-0365,Jayden,Williams,BS Mechanical Engineering
+p-00030,same,oracle,,b2-0507,Vikram,Reddy,BA Economics,r-0586,Vikram,Reddy,BA Economics
+p-00031,same,oracle,,b2-0515,Katherine,Martinez-Vega,GR-MBA-FT,r-0063,Katherine,Martínez-Vega,MBA (Full-Time)
+p-00032,same,oracle,,b2-0536,Min,Liu,GR-MBA-PT,r-0462,Min,Liu,MBA (Part-Time)
+p-00033,same,oracle,,b2-0539,Min,Li,GR-MBA-FT,r-0536,Min,Li,MBA (Full-Time)
+p-00034,same,oracle,,b2-0586,Margaret,Robinson,GR-CS-MS,r-0554,Margaret,Peña,MS Computer Science

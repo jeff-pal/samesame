@@ -1,0 +1,20 @@
+name: evals
+
+on: [push, pull_request]
+
+jobs:
+  evals:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e ".[splink,dev]"
+      - name: Unit tests and the false-merge gate
+        run: pytest -q
+      - name: Eval gate on a fresh set of applicants
+        run: |
+          ss generate --people 300 --batches 5 --data .cache/gate-data
+          ss eval --data .cache/gate-data --batch 2 --matchers fs,llm,llm+rag --max-false-merge-rate 0.01 --min-precision 0.99
+          ss eval --data .cache/gate-data --batch 5 --matchers fs,llm,llm+rag --max-false-merge-rate 0.01 --min-precision 0.99

@@ -1,0 +1,606 @@
+record_id,true_registry_id,damage
+b2-0001,,new_applicant bait id_missing nickname email_changed program_abbrev
+b2-0002,r-0048,namesake id_changed typo_first dob_missing phone_changed
+b2-0003,r-0598,id_missing phonetic_first reapplicant email_missing program_code
+b2-0004,r-0235,id_changed email_old
+b2-0005,r-0159,namesake id_missing moved program_code
+b2-0006,r-0307,namesake id_changed typo_last email_shared
+b2-0007,r-0463,namesake id_missing program_code
+b2-0008,,new_applicant id_missing email_changed phone_changed program_code
+b2-0009,r-0044,id_missing program_abbrev
+b2-0010,r-0518,twin id_changed email_old program_code
+b2-0011,r-0401,phonetic_first email_changed phone_changed program_abbrev
+b2-0012,r-0319,id_missing moved
+b2-0013,r-0472,phonetic_first email_changed program_code
+b2-0014,r-0129,namesake id_missing accents_dropped email_old phone_changed
+b2-0015,r-0493,id_changed dob_day_month_swapped phone_changed program_code
+b2-0016,r-0487,id_changed accents_dropped email_old
+b2-0017,r-0570,id_missing typo_first romanization dob_missing
+b2-0018,r-0590,id_changed moved program_code
+b2-0019,r-0067,id_missing program_code
+b2-0020,r-0539,twin id_missing dob_missing phone_changed program_code
+b2-0021,r-0409,id_missing email_changed phone_changed
+b2-0022,r-0467,id_missing moved program_code
+b2-0023,r-0559,id_missing hyphen_changed dob_missing email_missing program_code
+b2-0024,r-0469,nickname dob_missing moved program_code
+b2-0025,r-0280,id_missing dob_missing moved program_code
+b2-0026,r-0125,email_old phone_missing program_code
+b2-0027,r-0488,program_abbrev
+b2-0028,r-0560,id_missing dob_missing email_old program_code
+b2-0029,r-0289,id_missing romanization email_old phone_changed program_code
+b2-0030,r-0556,id_missing email_changed program_abbrev
+b2-0031,,new_applicant bait id_changed accents_dropped email_old
+b2-0032,r-0288,id_missing
+b2-0033,r-0362,id_changed nickname moved program_switched
+b2-0034,r-0114,id_missing email_changed
+b2-0035,r-0270,id_changed compound_cut accents_dropped moved program_abbrev
+b2-0036,r-0196,twin id_changed email_missing phone_changed program_abbrev
+b2-0037,r-0484,id_changed dob_missing phone_changed
+b2-0038,r-0119,reapplicant email_shared phone_missing program_abbrev
+b2-0039,r-0489,program_code
+b2-0040,r-0577,reapplicant email_changed
+b2-0041,r-0468,id_missing dob_missing moved program_code
+b2-0042,r-0156,id_changed family_name_first program_code
+b2-0043,r-0060,id_changed program_code
+b2-0044,r-0103,id_missing program_code
+b2-0045,r-0444,id_missing program_code
+b2-0046,r-0574,program_code
+b2-0047,r-0237,id_missing
+b2-0048,r-0057,id_missing romanization family_name_first reapplicant moved
+b2-0049,r-0268,id_changed accents_dropped moved program_switched program_code
+b2-0050,r-0341,namesake id_changed family_name_first email_changed program_abbrev
+b2-0051,r-0204,id_missing email_changed phone_changed
+b2-0052,r-0220,id_changed reapplicant moved program_code
+b2-0053,r-0219,phone_changed program_code
+b2-0054,,new_applicant email_changed program_code
+b2-0055,r-0412,namesake id_changed program_code
+b2-0056,r-0139,id_missing phone_missing program_abbrev
+b2-0057,r-0548,id_missing nickname program_switched
+b2-0058,r-0425,id_changed family_name_first program_code
+b2-0059,r-0349,id_missing typo_first phone_changed
+b2-0060,r-0154,id_changed program_code
+b2-0061,r-0501,id_missing moved program_code
+b2-0062,r-0340,id_changed typo_last family_name_first
+b2-0063,r-0540,email_changed
+b2-0064,r-0360,accents_dropped phone_changed
+b2-0065,r-0375,id_changed dob_missing reapplicant email_shared
+b2-0066,r-0273,id_missing phone_changed program_code
+b2-0067,r-0511,twin id_changed program_abbrev
+b2-0068,r-0030,id_changed typo_first email_changed program_code
+b2-0069,r-0260,id_missing email_changed phone_changed
+b2-0070,r-0026,twin id_missing accents_dropped dob_day_month_swapped moved program_code
+b2-0071,r-0050,id_missing
+b2-0072,,new_applicant id_changed dob_missing program_code
+b2-0073,,new_applicant id_changed
+b2-0074,r-0107,email_old program_abbrev
+b2-0075,r-0166,id_changed typo_last email_old
+b2-0076,r-0433,id_missing dob_day_month_swapped phone_changed
+b2-0077,r-0098,id_missing program_code
+b2-0078,r-0315,id_missing email_changed phone_changed program_code
+b2-0079,r-0140,id_missing dob_missing program_code
+b2-0080,r-0216,email_changed phone_changed program_code
+b2-0081,,new_applicant bait id_missing email_changed phone_changed program_abbrev
+b2-0082,r-0215,id_changed typo_last family_name_first email_old program_abbrev
+b2-0083,r-0188,id_missing email_changed phone_changed
+b2-0084,,new_applicant id_changed typo_first hyphen_changed accents_dropped dob_missing email_old program_code
+b2-0085,r-0035,compound_cut accents_dropped email_old
+b2-0086,r-0526,twin phonetic_first email_shared program_code
+b2-0087,,new_applicant id_missing program_code
+b2-0088,r-0046,id_changed reapplicant moved
+b2-0089,r-0253,id_missing moved
+b2-0090,r-0419,id_missing
+b2-0091,r-0232,id_missing typo_last reapplicant moved program_code
+b2-0092,r-0174,id_changed typo_last program_code
+b2-0093,r-0571,typo_first accents_dropped program_code
+b2-0094,r-0437,id_missing moved
+b2-0095,r-0422,id_missing reapplicant moved
+b2-0096,r-0040,id_missing email_old phone_changed
+b2-0097,r-0507,twin id_missing dob_missing email_shared
+b2-0098,r-0503,dob_missing program_code
+b2-0099,r-0434,id_missing dob_day_month_swapped email_old program_code
+b2-0100,r-0212,id_changed email_changed phone_changed
+b2-0101,r-0027,twin id_missing dob_day_month_swapped email_shared program_abbrev
+b2-0102,r-0022,id_changed program_code
+b2-0103,,new_applicant romanization dob_missing email_old program_code
+b2-0104,r-0296,twin hyphen_changed accents_dropped email_old phone_changed program_code
+b2-0105,r-0407,id_changed phone_changed program_code
+b2-0106,r-0116,id_changed typo_first dob_missing program_abbrev
+b2-0107,r-0043,program_code
+b2-0108,r-0321,twin id_changed email_shared program_code
+b2-0109,r-0059,twin id_changed accents_dropped email_old phone_changed program_switched program_code
+b2-0110,r-0287,id_missing dob_missing email_changed program_code
+b2-0111,,new_applicant email_old
+b2-0112,r-0056,id_missing moved program_code
+b2-0113,r-0183,moved
+b2-0114,r-0346,id_missing accents_dropped email_old
+b2-0115,r-0049,id_changed dob_missing email_changed program_code
+b2-0116,r-0223,id_changed email_old phone_missing
+b2-0117,r-0390,id_missing dob_missing phone_changed program_code
+b2-0118,r-0062,id_missing email_changed program_code
+b2-0119,r-0163,id_changed email_changed
+b2-0120,r-0055,id_changed email_changed
+b2-0121,r-0207,id_missing moved program_code
+b2-0122,r-0281,id_changed typo_first email_changed phone_changed program_code
+b2-0123,r-0345,id_missing romanization email_old phone_changed
+b2-0124,r-0080,id_missing names_swapped email_old
+b2-0125,r-0592,nickname dob_missing email_changed
+b2-0126,r-0267,id_changed phone_changed
+b2-0127,r-0136,id_missing dob_missing program_code
+b2-0128,r-0061,id_missing compound_cut phone_changed program_code
+b2-0129,r-0381,phone_changed program_abbrev
+b2-0130,r-0218,accents_dropped dob_missing reapplicant moved program_code
+b2-0131,r-0259,id_missing dob_missing email_old program_code
+b2-0132,r-0325,dob_missing email_old program_code
+b2-0133,r-0555,reapplicant email_missing program_code
+b2-0134,r-0443,id_missing typo_last accents_dropped moved program_abbrev
+b2-0135,r-0089,id_changed dob_missing program_code
+b2-0136,r-0327,id_missing typo_first typo_last email_old program_code
+b2-0137,r-0538,twin id_missing moved program_code
+b2-0138,r-0309,id_missing email_changed program_code
+b2-0139,r-0483,id_missing email_old phone_changed program_code
+b2-0140,r-0160,id_missing dob_missing moved program_abbrev
+b2-0141,r-0486,dob_missing email_changed program_code
+b2-0142,,new_applicant bait id_changed
+b2-0143,r-0278,id_missing nickname dob_day_month_swapped moved program_code
+b2-0144,r-0541,id_missing moved program_code
+b2-0145,r-0078,id_missing hyphen_changed dob_day_month_swapped moved program_code
+b2-0146,r-0475,id_missing email_missing program_code
+b2-0147,r-0045,id_changed program_code
+b2-0148,r-0505,id_missing moved program_abbrev
+b2-0149,r-0209,id_missing nickname compound_cut email_changed phone_changed program_abbrev
+b2-0150,r-0173,id_missing phone_changed
+b2-0151,r-0182,email_missing program_code
+b2-0152,r-0573,id_missing typo_last moved
+b2-0153,r-0064,id_missing compound_cut accents_dropped dob_missing reapplicant email_changed phone_changed program_code
+b2-0154,r-0096,id_changed email_old program_code
+b2-0155,r-0137,id_changed moved program_code
+b2-0156,r-0331,id_missing moved program_code
+b2-0157,r-0355,moved
+b2-0158,r-0575,id_changed typo_first hyphen_changed phone_changed program_code
+b2-0159,r-0079,email_changed phone_changed
+b2-0160,r-0133,moved program_code
+b2-0161,r-0596,id_missing moved program_abbrev
+b2-0162,r-0524,id_missing compound_cut accents_dropped reapplicant email_changed phone_changed program_code
+b2-0163,r-0132,id_missing email_changed program_abbrev
+b2-0164,r-0279,id_changed program_code
+b2-0165,r-0473,id_missing email_changed program_code
+b2-0166,r-0213,id_missing nickname moved
+b2-0167,r-0417,id_changed dob_missing moved
+b2-0168,r-0370,id_missing email_old program_abbrev
+b2-0169,r-0042,id_changed
+b2-0170,r-0172,moved
+b2-0171,r-0276,id_changed typo_last email_changed
+b2-0172,r-0201,id_missing phone_changed program_code
+b2-0173,r-0393,namesake moved program_code
+b2-0174,r-0144,typo_last dob_day_month_swapped
+b2-0175,r-0112,twin id_missing typo_first email_old phone_missing program_code
+b2-0176,r-0396,id_missing program_code
+b2-0177,r-0181,id_changed dob_missing email_old program_code
+b2-0178,r-0482,id_changed dob_missing program_code
+b2-0179,r-0263,id_changed typo_first accents_dropped moved program_code
+b2-0180,r-0210,email_old
+b2-0181,r-0275,
+b2-0182,r-0229,namesake
+b2-0183,r-0138,id_missing dob_missing email_changed
+b2-0184,r-0298,id_changed family_name_first program_code
+b2-0185,r-0377,id_changed names_swapped dob_missing email_old program_code
+b2-0186,r-0453,typo_first
+b2-0187,r-0347,email_changed phone_changed program_code
+b2-0188,r-0106,id_missing email_old program_code
+b2-0189,,new_applicant id_changed hyphen_changed phone_changed program_code
+b2-0190,r-0180,namesake id_missing typo_first family_name_first email_missing program_abbrev
+b2-0191,r-0029,id_missing names_swapped email_changed program_code
+b2-0192,r-0446,typo_last dob_missing phone_changed
+b2-0193,r-0395,id_missing program_abbrev
+b2-0194,r-0142,id_missing accents_dropped moved program_code
+b2-0195,r-0578,id_missing email_shared phone_changed program_abbrev
+b2-0196,r-0334,id_missing accents_dropped moved program_abbrev
+b2-0197,,new_applicant program_code
+b2-0198,r-0299,id_missing dob_day_month_swapped program_code
+b2-0199,r-0141,id_changed names_swapped moved program_code
+b2-0200,r-0236,id_changed email_shared program_abbrev
+b2-0201,r-0254,id_missing moved
+b2-0202,r-0494,id_changed accents_dropped dob_missing program_abbrev
+b2-0203,r-0208,id_missing dob_missing moved
+b2-0204,r-0303,id_changed dob_missing email_changed
+b2-0205,r-0414,id_missing nickname dob_day_month_swapped email_shared program_code
+b2-0206,r-0408,moved program_code id_collision
+b2-0207,r-0023,id_changed moved program_abbrev
+b2-0208,r-0225,accents_dropped dob_missing moved
+b2-0209,r-0093,id_changed dob_missing moved program_abbrev
+b2-0210,,new_applicant bait id_changed email_missing phone_changed
+b2-0211,r-0387,namesake reapplicant email_changed phone_missing
+b2-0212,r-0338,id_changed moved program_code
+b2-0213,r-0190,id_missing dob_missing email_old
+b2-0214,r-0092,id_changed phonetic_first program_code
+b2-0215,r-0130,twin id_missing hyphen_changed email_changed program_switched program_code
+b2-0216,r-0162,dob_missing email_changed program_code
+b2-0217,r-0241,email_old program_code
+b2-0218,r-0076,namesake id_missing dob_missing moved email_old program_code
+b2-0219,r-0034,id_missing accents_dropped dob_missing moved program_abbrev
+b2-0220,r-0587,namesake id_missing
+b2-0221,r-0261,id_changed email_changed program_abbrev
+b2-0222,r-0534,twin id_changed email_changed
+b2-0223,r-0184,id_missing email_changed phone_changed program_code
+b2-0224,r-0036,id_changed dob_missing email_old phone_changed program_abbrev
+b2-0225,r-0085,id_missing accents_dropped dob_missing reapplicant moved program_code
+b2-0226,r-0581,id_missing moved program_code
+b2-0227,r-0350,id_missing phone_changed
+b2-0228,r-0145,id_missing family_name_first email_changed program_code
+b2-0229,r-0498,typo_first program_code id_collision
+b2-0230,r-0385,id_changed moved program_code
+b2-0231,r-0527,twin moved program_code
+b2-0232,r-0123,id_changed nickname dob_missing email_changed program_code
+b2-0233,r-0428,id_missing email_changed
+b2-0234,r-0282,id_missing compound_cut accents_dropped dob_missing email_changed
+b2-0235,r-0529,id_missing email_changed
+b2-0236,,new_applicant id_missing accents_dropped program_abbrev
+b2-0237,r-0447,id_missing dob_missing moved program_abbrev
+b2-0238,r-0500,email_missing phone_missing program_abbrev
+b2-0239,r-0595,email_old program_code
+b2-0240,r-0471,program_code
+b2-0241,r-0514,twin id_changed typo_last dob_missing moved program_abbrev
+b2-0242,r-0461,id_changed phone_changed program_code
+b2-0243,r-0033,reapplicant email_changed phone_changed program_code
+b2-0244,r-0435,id_changed romanization email_changed program_code
+b2-0245,r-0058,twin id_missing moved program_switched
+b2-0246,r-0441,id_missing email_changed program_code
+b2-0247,r-0206,id_missing accents_dropped email_changed
+b2-0248,r-0343,id_missing typo_last email_changed
+b2-0249,r-0378,id_changed dob_missing moved program_abbrev
+b2-0250,r-0274,id_missing compound_cut email_changed
+b2-0251,r-0530,id_changed moved program_code
+b2-0252,r-0480,dob_missing email_changed program_abbrev
+b2-0253,r-0454,family_name_first dob_day_month_swapped
+b2-0254,r-0389,id_changed email_changed phone_changed program_code
+b2-0255,r-0240,twin id_missing program_code
+b2-0256,r-0065,id_missing email_missing program_abbrev
+b2-0257,r-0394,id_changed email_changed phone_changed program_abbrev
+b2-0258,r-0317,id_missing phonetic_last email_changed phone_changed
+b2-0259,r-0457,id_missing accents_dropped email_changed program_code
+b2-0260,r-0153,id_changed program_code
+b2-0261,r-0399,id_missing dob_day_month_swapped phone_changed program_code
+b2-0262,r-0544,id_missing typo_first email_changed phone_changed program_code
+b2-0263,r-0191,namesake id_missing reapplicant email_changed
+b2-0264,r-0415,id_missing email_old
+b2-0265,r-0251,id_changed email_missing phone_missing
+b2-0266,r-0418,reapplicant phone_changed program_code
+b2-0267,r-0170,id_missing program_code
+b2-0268,r-0508,id_missing program_code
+b2-0269,r-0416,id_missing email_shared program_code
+b2-0270,r-0342,namesake id_missing dob_missing moved email_old program_code
+b2-0271,r-0589,id_missing program_abbrev
+b2-0272,r-0551,twin moved program_abbrev
+b2-0273,r-0510,twin id_changed phonetic_last moved program_switched program_abbrev
+b2-0274,r-0205,id_missing accents_dropped program_switched program_abbrev
+b2-0275,r-0361,accents_dropped email_old program_switched program_code
+b2-0276,r-0432,id_missing email_changed program_code
+b2-0277,r-0423,id_changed email_old phone_changed
+b2-0278,r-0250,id_missing accents_dropped program_code
+b2-0279,r-0104,id_changed dob_missing program_code
+b2-0280,r-0600,id_changed romanization email_old program_code
+b2-0281,r-0366,id_missing dob_missing email_changed
+b2-0282,r-0429,dob_missing
+b2-0283,r-0305,id_missing email_changed program_code
+b2-0284,r-0470,id_changed moved program_abbrev
+b2-0285,r-0490,id_missing accents_dropped moved
+b2-0286,r-0090,id_changed dob_missing email_old program_code
+b2-0287,r-0072,id_changed email_missing
+b2-0288,r-0513,twin id_missing email_changed
+b2-0289,r-0458,id_changed moved program_abbrev
+b2-0290,r-0247,id_missing dob_missing
+b2-0291,r-0391,id_changed email_changed phone_changed
+b2-0292,,new_applicant id_changed accents_dropped email_changed phone_changed program_abbrev
+b2-0293,r-0339,id_changed program_code
+b2-0294,r-0038,id_missing moved program_code
+b2-0295,r-0169,id_missing romanization email_old phone_changed
+b2-0296,r-0364,namesake id_missing names_swapped dob_missing phone_missing program_code
+b2-0297,r-0369,id_missing program_code
+b2-0298,r-0535,twin id_changed last_name_changed email_old phone_changed program_code
+b2-0299,r-0126,id_missing
+b2-0300,r-0431,id_missing program_abbrev
+b2-0301,r-0242,id_missing typo_last moved program_abbrev
+b2-0302,r-0091,id_missing family_name_first dob_missing program_code
+b2-0303,r-0272,id_changed romanization email_old program_code
+b2-0304,r-0308,namesake id_changed dob_missing program_abbrev
+b2-0305,r-0585,id_changed typo_first family_name_first email_old program_abbrev
+b2-0306,,new_applicant id_missing typo_first program_switched
+b2-0307,r-0545,phone_changed
+b2-0308,,new_applicant id_missing email_old program_code
+b2-0309,r-0306,id_missing typo_first hyphen_changed email_changed program_abbrev
+b2-0310,r-0037,family_name_first dob_missing program_abbrev
+b2-0311,r-0485,id_missing phonetic_first email_missing program_code
+b2-0312,r-0310,id_missing accents_dropped email_old phone_changed program_code
+b2-0313,r-0053,id_changed program_abbrev
+b2-0314,r-0113,phonetic_last email_changed program_code
+b2-0315,r-0086,id_missing dob_missing moved
+b2-0316,,new_applicant bait email_changed
+b2-0317,r-0356,id_missing moved program_abbrev
+b2-0318,r-0506,twin id_missing email_changed phone_missing
+b2-0319,r-0481,email_old phone_changed
+b2-0320,r-0566,id_changed phone_changed program_abbrev
+b2-0321,r-0532,namesake id_changed email_old program_abbrev
+b2-0322,r-0337,id_missing moved program_code
+b2-0323,r-0277,id_missing typo_first email_changed
+b2-0324,r-0452,dob_missing email_missing program_code
+b2-0325,r-0168,id_changed dob_day_month_swapped program_code
+b2-0326,r-0094,id_changed hyphen_changed moved program_code
+b2-0327,r-0451,email_old
+b2-0328,,new_applicant id_missing program_code
+b2-0329,r-0070,id_missing email_changed phone_missing program_code
+b2-0330,r-0239,twin id_changed reapplicant email_changed
+b2-0331,r-0161,id_missing hyphen_changed phone_changed
+b2-0332,r-0436,email_old program_abbrev
+b2-0333,r-0550,id_missing names_swapped email_changed
+b2-0334,r-0420,twin id_changed dob_missing phone_missing email_shared program_switched program_abbrev
+b2-0335,r-0258,
+b2-0336,r-0499,id_missing reapplicant email_changed phone_changed program_abbrev
+b2-0337,r-0332,id_missing dob_missing moved program_abbrev
+b2-0338,r-0323,id_changed email_shared program_switched program_abbrev
+b2-0339,r-0558,names_swapped email_changed
+b2-0340,r-0455,names_swapped
+b2-0341,r-0150,email_old phone_missing program_abbrev
+b2-0342,r-0020,id_missing dob_missing email_old program_code
+b2-0343,r-0404,namesake program_switched
+b2-0344,r-0271,id_missing
+b2-0345,r-0403,accents_dropped program_abbrev
+b2-0346,r-0344,accents_dropped dob_day_month_swapped phone_changed program_abbrev
+b2-0347,,new_applicant bait
+b2-0348,r-0149,id_changed phone_changed program_code
+b2-0349,r-0314,id_missing moved program_abbrev
+b2-0350,r-0024,id_changed reapplicant moved program_code
+b2-0351,r-0456,id_missing accents_dropped email_old phone_changed
+b2-0352,r-0069,dob_day_month_swapped email_old program_code
+b2-0353,r-0032,id_missing names_swapped email_changed program_code
+b2-0354,r-0561,id_changed program_switched program_code
+b2-0355,r-0203,id_missing typo_first email_changed phone_changed
+b2-0356,r-0109,email_changed program_code
+b2-0357,r-0256,id_missing moved program_abbrev
+b2-0358,r-0557,id_missing typo_first dob_missing program_abbrev
+b2-0359,r-0440,id_changed typo_last email_changed program_abbrev
+b2-0360,r-0031,moved program_abbrev
+b2-0361,r-0593,id_missing
+b2-0362,r-0102,id_missing
+b2-0363,r-0563,namesake moved program_code
+b2-0364,r-0509,names_swapped moved program_code
+b2-0365,,new_applicant id_missing email_old
+b2-0366,r-0438,id_changed typo_first program_code
+b2-0367,r-0245,id_changed email_changed phone_missing program_abbrev
+b2-0368,r-0284,id_missing last_name_changed names_swapped email_old program_switched program_code
+b2-0369,r-0424,id_missing email_changed
+b2-0370,r-0262,id_missing typo_first email_old program_code
+b2-0371,r-0329,id_missing email_old program_abbrev
+b2-0372,r-0406,id_missing nickname moved
+b2-0373,r-0179,namesake id_missing romanization family_name_first email_old phone_changed program_code
+b2-0374,r-0351,id_missing nickname dob_missing email_changed phone_missing program_code
+b2-0375,r-0450,dob_day_month_swapped
+b2-0376,,new_applicant id_missing reapplicant email_old
+b2-0377,r-0547,id_missing compound_cut email_old phone_changed program_abbrev
+b2-0378,r-0400,id_missing phone_changed
+b2-0379,r-0117,id_changed accents_dropped email_old
+b2-0380,r-0265,id_changed program_code
+b2-0381,r-0198,id_changed accents_dropped dob_missing email_old program_code
+b2-0382,r-0311,id_missing email_old program_code
+b2-0383,r-0372,id_missing email_changed phone_changed program_code
+b2-0384,r-0363,namesake email_changed program_abbrev
+b2-0385,r-0019,id_missing romanization email_old
+b2-0386,r-0226,id_missing accents_dropped reapplicant phone_missing
+b2-0387,r-0516,namesake id_missing email_changed program_code
+b2-0388,r-0127,id_missing email_changed program_code
+b2-0389,r-0324,id_changed hyphen_changed email_changed phone_changed
+b2-0390,r-0081,
+b2-0391,r-0248,id_missing moved program_abbrev
+b2-0392,r-0374,id_changed dob_missing reapplicant moved
+b2-0393,r-0087,namesake id_missing program_code
+b2-0394,r-0147,id_changed accents_dropped program_abbrev
+b2-0395,r-0292,id_missing email_shared
+b2-0396,r-0074,id_missing
+b2-0397,r-0175,id_changed dob_day_month_swapped moved
+b2-0398,r-0330,id_changed accents_dropped names_swapped dob_missing phone_changed program_abbrev
+b2-0399,r-0084,family_name_first dob_missing moved program_code id_collision
+b2-0400,r-0599,id_changed email_changed
+b2-0401,r-0591,moved
+b2-0402,r-0569,id_changed moved program_code
+b2-0403,r-0300,id_missing email_changed phone_missing program_code
+b2-0404,r-0083,nickname typo_last email_changed
+b2-0405,r-0474,id_changed
+b2-0406,r-0546,id_changed typo_first moved program_code
+b2-0407,r-0252,phone_missing program_code
+b2-0408,r-0227,id_missing email_changed phone_changed program_code
+b2-0409,r-0354,id_changed dob_missing email_old program_abbrev
+b2-0410,r-0320,twin id_missing dob_missing email_old program_code
+b2-0411,r-0066,id_missing phone_changed program_code
+b2-0412,r-0185,id_missing reapplicant moved program_abbrev
+b2-0413,r-0243,id_changed accents_dropped dob_missing email_old
+b2-0414,r-0568,id_changed moved program_code
+b2-0415,r-0442,id_changed dob_missing phone_changed program_code
+b2-0416,r-0101,email_shared program_abbrev
+b2-0417,r-0246,id_changed typo_last email_old phone_changed program_code
+b2-0418,r-0077,namesake id_missing dob_missing moved email_old program_code
+b2-0419,r-0582,id_missing email_changed phone_changed
+b2-0420,r-0110,program_code
+b2-0421,r-0517,nickname moved
+b2-0422,r-0335,id_changed moved program_abbrev
+b2-0423,r-0269,email_old
+b2-0424,r-0542,id_changed program_abbrev
+b2-0425,r-0380,id_missing dob_missing email_old
+b2-0426,r-0200,id_changed accents_dropped
+b2-0427,,new_applicant bait id_changed dob_missing email_old program_code
+b2-0428,r-0336,id_changed moved
+b2-0429,r-0018,email_shared phone_changed program_code
+b2-0430,r-0041,id_missing last_name_changed email_changed program_switched
+b2-0431,r-0178,id_missing accents_dropped moved program_code
+b2-0432,r-0202,id_changed dob_day_month_swapped email_changed
+b2-0433,r-0594,id_changed typo_first compound_cut program_code
+b2-0434,r-0515,namesake id_changed dob_missing email_missing
+b2-0435,r-0099,hyphen_changed moved
+b2-0436,r-0195,typo_first dob_day_month_swapped program_code
+b2-0437,r-0016,id_missing program_code
+b2-0438,r-0158,namesake id_changed moved program_abbrev
+b2-0439,r-0502,id_changed email_old phone_changed program_code
+b2-0440,r-0217,id_missing program_code
+b2-0441,r-0583,dob_missing program_code
+b2-0442,r-0313,id_missing email_old phone_missing
+b2-0443,r-0266,id_changed dob_missing email_old
+b2-0444,r-0584,id_changed dob_missing program_code
+b2-0445,r-0297,twin hyphen_changed accents_dropped dob_missing email_missing
+b2-0446,r-0397,twin id_missing program_switched
+b2-0447,r-0522,namesake id_missing phonetic_last program_code
+b2-0448,r-0496,id_missing reapplicant moved
+b2-0449,r-0464,namesake id_missing dob_missing moved email_old program_code
+b2-0450,r-0553,id_missing names_swapped program_code
+b2-0451,r-0318,id_missing moved program_code
+b2-0452,r-0294,
+b2-0453,r-0304,nickname email_changed program_code
+b2-0454,r-0525,reapplicant moved
+b2-0455,r-0134,id_changed typo_last family_name_first
+b2-0456,r-0255,id_missing typo_first program_code
+b2-0457,r-0122,namesake id_missing dob_missing moved program_code
+b2-0458,r-0523,namesake id_missing names_swapped email_changed phone_missing program_abbrev
+b2-0459,r-0021,id_missing program_abbrev
+b2-0460,r-0233,namesake id_missing email_changed
+b2-0461,r-0466,id_missing email_changed phone_changed program_code
+b2-0462,r-0528,typo_first moved program_abbrev
+b2-0463,r-0039,id_missing moved program_code
+b2-0464,r-0257,phone_changed program_code
+b2-0465,r-0567,id_missing dob_missing email_changed phone_changed
+b2-0466,,new_applicant id_missing program_code
+b2-0467,r-0384,id_changed moved
+b2-0468,r-0316,id_missing dob_missing
+b2-0469,r-0379,id_changed romanization program_code
+b2-0470,r-0017,id_missing last_name_changed moved program_abbrev
+b2-0471,r-0301,namesake id_missing phone_changed program_abbrev
+b2-0472,r-0519,twin id_changed reapplicant moved program_abbrev
+b2-0473,r-0283,id_changed email_changed program_abbrev
+b2-0474,,new_applicant bait phone_changed
+b2-0475,r-0197,twin romanization dob_missing moved
+b2-0476,r-0427,id_changed dob_missing email_changed phone_changed program_code
+b2-0477,r-0405,namesake dob_day_month_swapped phone_missing program_code
+b2-0478,r-0512,id_missing dob_missing program_code
+b2-0479,r-0177,namesake id_missing moved program_code
+b2-0480,,new_applicant bait id_missing compound_cut accents_dropped program_abbrev
+b2-0481,r-0495,id_changed moved
+b2-0482,,new_applicant bait email_changed program_code
+b2-0483,r-0115,accents_dropped phone_changed
+b2-0484,r-0152,id_changed dob_missing email_missing phone_changed
+b2-0485,r-0413,email_changed phone_changed program_code
+b2-0486,r-0124,id_changed moved program_abbrev
+b2-0487,r-0082,id_missing program_abbrev
+b2-0488,r-0222,id_changed typo_first compound_cut email_changed program_code
+b2-0489,r-0118,id_missing
+b2-0490,,new_applicant program_code
+b2-0491,r-0194,id_missing family_name_first email_shared program_code
+b2-0492,r-0543,
+b2-0493,r-0597,id_changed dob_missing email_changed phone_changed
+b2-0494,,new_applicant id_missing email_old program_code
+b2-0495,r-0088,namesake id_missing dob_missing moved email_old program_code
+b2-0496,r-0531,namesake id_missing dob_missing moved email_old program_code
+b2-0497,r-0095,id_changed email_old
+b2-0498,r-0388,namesake id_missing family_name_first moved
+b2-0499,r-0410,last_name_changed program_code
+b2-0500,r-0459,
+b2-0501,r-0386,email_old
+b2-0502,r-0128,namesake id_missing last_name_changed
+b2-0503,r-0120,id_changed typo_last program_code
+b2-0504,r-0537,namesake family_name_first email_old program_code
+b2-0505,,new_applicant id_changed accents_dropped phone_missing program_code
+b2-0506,r-0365,dob_missing moved program_abbrev
+b2-0507,r-0586,id_changed dob_missing moved
+b2-0508,r-0478,id_missing typo_last email_missing program_abbrev
+b2-0509,r-0073,
+b2-0510,r-0312,id_changed typo_first
+b2-0511,r-0211,typo_first email_old
+b2-0512,r-0199,id_missing program_code
+b2-0513,r-0367,id_changed last_name_changed dob_missing email_old
+b2-0514,r-0373,id_changed phonetic_last email_changed
+b2-0515,r-0063,id_missing accents_dropped dob_missing moved program_code
+b2-0516,r-0148,accents_dropped names_swapped dob_missing email_changed phone_changed program_abbrev
+b2-0517,r-0075,romanization family_name_first moved
+b2-0518,r-0460,id_missing email_old program_code
+b2-0519,r-0497,id_missing accents_dropped reapplicant moved program_abbrev
+b2-0520,r-0290,namesake id_missing reapplicant moved program_code
+b2-0521,r-0328,id_changed email_changed phone_missing
+b2-0522,r-0465,namesake dob_missing program_abbrev
+b2-0523,r-0105,id_missing dob_missing email_old program_abbrev
+b2-0524,r-0552,twin id_missing typo_last phone_changed program_code
+b2-0525,r-0549,id_missing email_changed
+b2-0526,r-0100,id_changed email_missing program_code
+b2-0527,r-0376,id_missing nickname names_swapped program_code
+b2-0528,r-0565,id_changed program_abbrev
+b2-0529,r-0562,id_changed compound_cut accents_dropped email_old program_code
+b2-0530,r-0228,id_changed phone_changed program_code
+b2-0531,r-0368,id_changed typo_last email_missing program_abbrev
+b2-0532,r-0588,namesake id_missing reapplicant program_code
+b2-0533,r-0121,namesake phonetic_first phone_changed
+b2-0534,,new_applicant id_changed typo_first email_changed phone_changed program_code
+b2-0535,r-0264,typo_last dob_missing email_old program_switched
+b2-0536,r-0462,namesake id_missing dob_missing moved program_code
+b2-0537,r-0302,namesake typo_last moved program_abbrev id_collision
+b2-0538,r-0445,id_changed email_changed phone_changed program_abbrev
+b2-0539,r-0536,namesake id_changed dob_missing moved program_code
+b2-0540,r-0430,nickname moved program_code
+b2-0541,r-0249,dob_missing
+b2-0542,r-0504,id_missing email_changed program_code
+b2-0543,r-0231,id_missing typo_last program_code
+b2-0544,,new_applicant bait id_missing nickname email_changed program_code
+b2-0545,r-0224,id_missing email_changed phone_missing program_abbrev
+b2-0546,r-0051,twin id_missing typo_first dob_missing email_changed program_code
+b2-0547,r-0491,namesake id_changed moved program_abbrev
+b2-0548,r-0187,id_missing family_name_first email_changed phone_changed program_code
+b2-0549,r-0165,email_old program_abbrev
+b2-0550,r-0358,namesake names_swapped moved program_abbrev
+b2-0551,r-0230,namesake id_missing typo_first dob_missing
+b2-0552,r-0448,id_missing phonetic_first program_code
+b2-0553,r-0371,id_missing romanization family_name_first dob_missing email_changed program_code
+b2-0554,r-0028,program_code
+b2-0555,r-0359,namesake id_missing email_old
+b2-0556,r-0234,namesake id_missing phone_changed program_code
+b2-0557,r-0352,email_changed program_code
+b2-0558,r-0576,id_changed
+b2-0559,r-0333,id_changed moved
+b2-0560,r-0143,id_changed dob_day_month_swapped email_old program_code
+b2-0561,r-0135,id_changed typo_last names_swapped email_changed program_code
+b2-0562,r-0520,email_old
+b2-0563,r-0221,id_missing nickname moved program_code
+b2-0564,r-0286,email_changed phone_missing program_code
+b2-0565,r-0192,namesake id_missing email_old program_code
+b2-0566,r-0285,id_changed
+b2-0567,r-0521,id_missing email_old
+b2-0568,r-0189,typo_first typo_last dob_day_month_swapped moved
+b2-0569,r-0449,id_missing email_old phone_changed program_code
+b2-0570,r-0108,id_changed email_changed
+b2-0571,r-0111,twin moved program_abbrev id_collision
+b2-0572,r-0097,id_missing email_shared phone_changed program_code
+b2-0573,r-0238,id_missing dob_missing program_abbrev
+b2-0574,r-0025,id_missing email_changed phone_changed program_code
+b2-0575,,new_applicant bait id_changed phone_changed program_abbrev
+b2-0576,r-0476,dob_missing program_code
+b2-0577,r-0382,id_missing dob_missing
+b2-0578,r-0068,id_changed
+b2-0579,r-0564,namesake program_code
+b2-0580,r-0353,email_changed program_code
+b2-0581,r-0295,id_missing compound_cut moved
+b2-0582,r-0357,phone_changed
+b2-0583,r-0071,dob_missing email_changed program_code
+b2-0584,r-0291,namesake id_changed nickname email_changed program_code
+b2-0585,r-0439,id_changed dob_day_month_swapped moved program_abbrev
+b2-0586,r-0554,last_name_changed dob_missing email_changed phone_changed program_code id_collision
+b2-0587,r-0348,moved program_code
+b2-0588,r-0293,id_changed compound_cut accents_dropped program_abbrev
+b2-0589,r-0047,namesake id_changed email_changed program_code
+b2-0590,r-0164,id_missing email_old phone_missing
+b2-0591,r-0533,id_changed program_code
+b2-0592,r-0579,id_missing email_old phone_changed program_code
+b2-0593,r-0402,id_missing phone_changed program_abbrev
+b2-0594,r-0193,reapplicant program_code
+b2-0595,r-0477,
+b2-0596,r-0171,id_missing compound_cut accents_dropped dob_day_month_swapped moved program_code
+b2-0597,r-0326,email_changed phone_changed
+b2-0598,r-0151,accents_dropped
+b2-0599,r-0244,id_missing dob_missing
+b2-0600,r-0398,twin romanization family_name_first moved
+b2-0601,r-0167,id_missing email_old phone_changed program_code
+b2-0602,r-0176,namesake id_changed moved
+b2-0603,r-0421,twin email_old program_code
+b2-0604,,new_applicant bait id_changed email_changed program_code
+b2-0605,r-0052,twin id_missing email_changed program_code
