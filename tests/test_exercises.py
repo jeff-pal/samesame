@@ -1,6 +1,8 @@
 """Exercise notebooks are standalone: they run without this repo's code, and their checks agree with it."""
 
+import ast
 import json
+import re
 from pathlib import Path
 
 import nbformat
@@ -52,7 +54,12 @@ def test_starter_runs_without_errors(path):
 
 @pytest.mark.parametrize("path", STARTERS + SOLUTIONS, ids=lambda p: f"{p.parent.name}/{p.stem}")
 def test_standalone(path):
-    src = "\n".join(c.source for c in nbformat.read(path, as_version=4).cells if c.cell_type == "code")
+    nb = nbformat.read(path, as_version=4)
+    src = "\n".join(c.source for c in nb.cells if c.cell_type == "code")
+    # the one allowed mention: the GitHub address the data is downloaded from
+    configs = re.findall(r"^CONFIG = (.*)$", src, flags=re.M)
+    assert [ast.literal_eval(c) for c in configs] == [nb.metadata["ss"]["config"]]
+    src = src.replace(f"CONFIG = {configs[0]}", "")
     assert "samesame" not in src and "import ss" not in src
 
 
@@ -259,14 +266,16 @@ def test_unmatched_solution_marker_fails_the_build():
 
 
 def test_buttons_follow_the_config_baked_into_notebooks(tmp_path):
-    """config.json says published, notebooks were built unpublished → the index must report what the notebooks contain."""
+    """config.json changed after the notebooks were built → the index must report what the notebooks contain."""
     import shutil
 
     from samesame.course.exercises import Exercises
 
     shutil.copy(EX / "00-meet-the-data.ipynb", tmp_path)
     (tmp_path / "config.json").write_text('{"repo": "someone/else", "branch": "main"}')
-    assert Exercises(tmp_path).config()["repo"] == ""
+    baked = nbformat.read(tmp_path / "00-meet-the-data.ipynb", as_version=4).metadata["ss"]["config"]
+    assert baked["repo"] != "someone/else"
+    assert Exercises(tmp_path).config() == baked
 
 
 def test_cell_ids_are_stable():
