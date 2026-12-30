@@ -5,7 +5,7 @@ Each incoming application row is **the same applicant**, **a new applicant**, or
 SameSame runs six solutions on the same seeded data with known answers, compares them, and
 measures what each one buys. It is a CLI and a library, not a service: nothing here takes requests.
 
-The write-up lives at **jeffpalheta.com/research/identity-resolution**: a 17-chapter course whose
+The write-up lives at **[jeffpalheta.com/deep-dives/identity-resolution](https://www.jeffpalheta.com/deep-dives/identity-resolution)**: a 17-chapter course whose
 every number comes from this repo (`ss export-site`, below).
 
 - **Why it matters:** "one applicant, one row". Duplicates inflate the counts a university reports
